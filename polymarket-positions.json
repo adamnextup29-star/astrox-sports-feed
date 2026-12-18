@@ -1,13 +1,13 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-18T01:45:07.728Z",
+ "updatedAt": "2026-12-18T01:46:39.447Z",
  "ok": true,
  "accounts": [
   {
    "account": "sports",
    "ok": true,
-   "openCount": 4
+   "openCount": 3
   },
   {
    "account": "main",
@@ -15,253 +15,8 @@
    "error": "HTTP 401 (API key rejected)"
   }
  ],
- "openCount": 4,
+ "openCount": 3,
  "positions": [
-  {
-   "id": "crossd-0e6880c407c17508",
-   "account": "sports",
-   "kind": "combo",
-   "title": "22-leg combo · DAL Mavericks vs. PHI 76ers + POR Trail Blazers vs. IND Pacers",
-   "side": "Combo (Yes)",
-   "shares": 72.88,
-   "entryPrice": 0.132,
-   "avgPriceInclFees": 0.145,
-   "currentPrice": 0.1401,
-   "costBasisUsd": 10.56,
-   "baseCostUsd": 9.65,
-   "feesUsd": 0.91,
-   "currentValueUsd": 10.21,
-   "unrealizedPnlUsd": -0.35,
-   "priceMove": 0.0081,
-   "legCounts": {
-    "pending": 20,
-    "won": 2
-   },
-   "legs": [
-    {
-     "title": "DAL Mavericks vs. PHI 76ers",
-     "pick": "76ers",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.89,
-     "league": "NBA"
-    },
-    {
-     "title": "POR Trail Blazers vs. IND Pacers",
-     "pick": "Trail Blazers",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.795,
-     "league": "NBA"
-    },
-    {
-     "title": "DAL Mavericks vs. PHI 76ers",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.96,
-     "league": "NBA"
-    },
-    {
-     "title": "DAL Mavericks vs. PHI 76ers",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.99,
-     "league": "NBA"
-    },
-    {
-     "title": "DAL Mavericks vs. PHI 76ers",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.975,
-     "league": "NBA"
-    },
-    {
-     "title": "DAL Mavericks vs. PHI 76ers",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.01,
-     "league": "NBA"
-    },
-    {
-     "title": "DAL Mavericks vs. PHI 76ers",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "won",
-     "live": true,
-     "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.99,
-     "league": "NBA"
-    },
-    {
-     "title": "DAL Mavericks vs. PHI 76ers",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.825,
-     "league": "NBA"
-    },
-    {
-     "title": "DAL Mavericks vs. PHI 76ers",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.93,
-     "league": "NBA"
-    },
-    {
-     "title": "DAL Mavericks vs. PHI 76ers",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.43,
-     "league": "NBA"
-    },
-    {
-     "title": "DAL Mavericks vs. PHI 76ers",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.975,
-     "league": "NBA"
-    },
-    {
-     "title": "DAL Mavericks vs. PHI 76ers",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.935,
-     "league": "NBA"
-    },
-    {
-     "title": "POR Trail Blazers vs. IND Pacers",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.98,
-     "league": "NBA"
-    },
-    {
-     "title": "POR Trail Blazers vs. IND Pacers",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.965,
-     "league": "NBA"
-    },
-    {
-     "title": "POR Trail Blazers vs. IND Pacers",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.75,
-     "league": "NBA"
-    },
-    {
-     "title": "POR Trail Blazers vs. IND Pacers",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.615,
-     "league": "NBA"
-    },
-    {
-     "title": "POR Trail Blazers vs. IND Pacers",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.96,
-     "league": "NBA"
-    },
-    {
-     "title": "POR Trail Blazers vs. IND Pacers",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "won",
-     "live": true,
-     "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.98,
-     "league": "NBA"
-    },
-    {
-     "title": "POR Trail Blazers vs. IND Pacers",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.95,
-     "league": "NBA"
-    },
-    {
-     "title": "POR Trail Blazers vs. IND Pacers",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.545,
-     "league": "NBA"
-    },
-    {
-     "title": "POR Trail Blazers vs. IND Pacers",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.555,
-     "league": "NBA"
-    },
-    {
-     "title": "POR Trail Blazers vs. IND Pacers",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.765,
-     "league": "NBA"
-    }
-   ],
-   "expired": false,
-   "positionUpdatedAt": "2026-12-18T00:40:26.270Z"
-  },
   {
    "id": "crossd-6bf5887940bae1c1",
    "account": "sports",
@@ -300,7 +55,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.305,
+     "indicativePrice": 0.275,
      "league": "NBA"
     },
     {
@@ -310,7 +65,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.82,
+     "indicativePrice": 0.815,
      "league": "NBA"
     },
     {
@@ -350,7 +105,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.155,
+     "indicativePrice": 0.16,
      "league": "NBA"
     },
     {
@@ -390,7 +145,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.175,
+     "indicativePrice": 0.205,
      "league": "NBA"
     },
     {
@@ -424,8 +179,8 @@
    "unrealizedPnlUsd": -1.78,
    "priceMove": 0,
    "legCounts": {
-    "pending": 26,
-    "won": 6,
+    "pending": 25,
+    "won": 7,
     "indeterminate": 1
    },
    "legs": [
@@ -456,7 +211,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.795,
+     "indicativePrice": 0.745,
      "league": "NBA"
     },
     {
@@ -526,7 +281,7 @@
      "state": "pending",
      "live": false,
      "startTime": "2026-12-18T02:00:00Z",
-     "indicativePrice": 0.87,
+     "indicativePrice": 0.875,
      "league": "NBA"
     },
     {
@@ -576,7 +331,7 @@
      "state": "pending",
      "live": false,
      "startTime": "2026-12-18T02:00:00Z",
-     "indicativePrice": 0.87,
+     "indicativePrice": 0.875,
      "league": "NBA"
     },
     {
@@ -623,7 +378,7 @@
      "title": "DAL Mavericks vs. PHI 76ers",
      "pick": "Yes",
      "side": "YES",
-     "state": "pending",
+     "state": "won",
      "live": true,
      "startTime": "2026-12-18T00:00:00Z",
      "indicativePrice": 0.88,
@@ -756,7 +511,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.765,
+     "indicativePrice": 0.735,
      "league": "NBA"
     }
    ],
@@ -820,7 +575,7 @@
      "state": "pending",
      "live": false,
      "startTime": "2026-12-19T01:00:00Z",
-     "indicativePrice": 0.4,
+     "indicativePrice": 0.395,
      "league": "NBA"
     },
     {
@@ -840,7 +595,7 @@
      "state": "pending",
      "live": false,
      "startTime": "2026-12-19T00:30:00Z",
-     "indicativePrice": 0.44,
+     "indicativePrice": 0.435,
      "league": "NBA"
     }
    ],
