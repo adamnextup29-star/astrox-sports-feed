@@ -1,7 +1,7 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-18T02:12:37.785Z",
+ "updatedAt": "2026-12-18T02:14:09.361Z",
  "ok": true,
  "accounts": [
   {
@@ -45,7 +45,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.23,
+     "indicativePrice": 0.245,
      "league": "NBA"
     },
     {
@@ -55,7 +55,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.16,
+     "indicativePrice": 0.155,
      "league": "NBA"
     },
     {
@@ -115,7 +115,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.79,
+     "indicativePrice": 0.795,
      "league": "NBA"
     },
     {
@@ -145,7 +145,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.04,
+     "indicativePrice": 0.045,
      "league": "NBA"
     },
     {
@@ -179,8 +179,8 @@
    "unrealizedPnlUsd": -1.78,
    "priceMove": 0,
    "legCounts": {
-    "pending": 23,
-    "won": 9,
+    "pending": 21,
+    "won": 11,
     "indeterminate": 1
    },
    "legs": [
@@ -191,7 +191,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-18T02:00:00Z",
-     "indicativePrice": 0.68,
+     "indicativePrice": 0.695,
      "league": "NBA"
     },
     {
@@ -201,7 +201,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.77,
+     "indicativePrice": 0.755,
      "league": "NBA"
     },
     {
@@ -211,7 +211,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.85,
+     "indicativePrice": 0.895,
      "league": "NBA"
     },
     {
@@ -231,7 +231,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-18T02:00:00Z",
-     "indicativePrice": 0.91,
+     "indicativePrice": 0.915,
      "league": "NBA"
     },
     {
@@ -241,7 +241,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-18T02:00:00Z",
-     "indicativePrice": 0.95,
+     "indicativePrice": 0.935,
      "league": "NBA"
     },
     {
@@ -251,7 +251,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-18T02:00:00Z",
-     "indicativePrice": 0.91,
+     "indicativePrice": 0.895,
      "league": "NBA"
     },
     {
@@ -271,7 +271,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-18T02:00:00Z",
-     "indicativePrice": 0.87,
+     "indicativePrice": 0.875,
      "league": "NBA"
     },
     {
@@ -281,7 +281,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-18T02:00:00Z",
-     "indicativePrice": 0.825,
+     "indicativePrice": 0.745,
      "league": "NBA"
     },
     {
@@ -291,7 +291,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-18T02:00:00Z",
-     "indicativePrice": 0.81,
+     "indicativePrice": 0.815,
      "league": "NBA"
     },
     {
@@ -301,7 +301,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-18T02:00:00Z",
-     "indicativePrice": 0.91,
+     "indicativePrice": 0.915,
      "league": "NBA"
     },
     {
@@ -311,7 +311,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-18T02:00:00Z",
-     "indicativePrice": 0.89,
+     "indicativePrice": 0.895,
      "league": "NBA"
     },
     {
@@ -321,7 +321,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-18T02:00:00Z",
-     "indicativePrice": 0.86,
+     "indicativePrice": 0.8,
      "league": "NBA"
     },
     {
@@ -331,7 +331,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-18T02:00:00Z",
-     "indicativePrice": 0.85,
+     "indicativePrice": 0.905,
      "league": "NBA"
     },
     {
@@ -388,7 +388,7 @@
      "title": "DAL Mavericks vs. PHI 76ers",
      "pick": "Yes",
      "side": "YES",
-     "state": "pending",
+     "state": "won",
      "live": true,
      "startTime": "2026-12-18T00:00:00Z",
      "indicativePrice": 0.94,
@@ -411,7 +411,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.79,
+     "indicativePrice": 0.795,
      "league": "NBA"
     },
     {
@@ -488,7 +488,7 @@
      "title": "DAL Mavericks vs. PHI 76ers",
      "pick": "Yes",
      "side": "YES",
-     "state": "pending",
+     "state": "won",
      "live": true,
      "startTime": "2026-12-18T00:00:00Z",
      "indicativePrice": 0.97,
@@ -501,7 +501,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.85,
+     "indicativePrice": 0.99,
      "league": "NBA"
     },
     {
@@ -555,7 +555,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-18T00:00:00Z",
-     "indicativePrice": 0.77,
+     "indicativePrice": 0.755,
      "league": "NBA"
     },
     {
