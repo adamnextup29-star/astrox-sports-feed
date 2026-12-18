@@ -1,7 +1,7 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-18T22:20:08.760Z",
+ "updatedAt": "2026-12-18T22:21:40.744Z",
  "ok": true,
  "accounts": [
   {
@@ -274,7 +274,7 @@
      "state": "pending",
      "live": false,
      "startTime": "2026-12-19T00:00:00Z",
-     "indicativePrice": 0.755,
+     "indicativePrice": 0.745,
      "league": "NBA"
     },
     {
@@ -330,13 +330,13 @@
    "shares": 798.65,
    "entryPrice": 0.022,
    "avgPriceInclFees": 0.025,
-   "currentPrice": 0.0262,
+   "currentPrice": 0.029,
    "costBasisUsd": 20,
    "baseCostUsd": 17.81,
    "feesUsd": 2.19,
-   "currentValueUsd": 20.92,
-   "unrealizedPnlUsd": 0.92,
-   "priceMove": 0.0042,
+   "currentValueUsd": 23.16,
+   "unrealizedPnlUsd": 3.16,
+   "priceMove": 0.007,
    "legCounts": {
     "pending": 38
    },
