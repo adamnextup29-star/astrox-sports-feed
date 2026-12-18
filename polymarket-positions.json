@@ -1,13 +1,13 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-18T02:30:57.227Z",
+ "updatedAt": "2026-12-18T02:32:28.848Z",
  "ok": true,
  "accounts": [
   {
    "account": "sports",
    "ok": true,
-   "openCount": 0
+   "openCount": 1
   },
   {
    "account": "main",
@@ -15,7 +15,242 @@
    "error": "HTTP 401 (API key rejected)"
   }
  ],
- "openCount": 0,
- "positions": [],
+ "openCount": 1,
+ "positions": [
+  {
+   "id": "crossd-bc01f220c26acc8a",
+   "account": "sports",
+   "kind": "combo",
+   "title": "21-leg combo · ATL Hawks vs. DEN Nuggets",
+   "side": "Combo (Yes)",
+   "shares": 483.24,
+   "entryPrice": 0.037,
+   "avgPriceInclFees": 0.041,
+   "currentPrice": 0.037,
+   "costBasisUsd": 20,
+   "baseCostUsd": 17.88,
+   "feesUsd": 2.12,
+   "currentValueUsd": 17.88,
+   "unrealizedPnlUsd": -2.12,
+   "priceMove": 0,
+   "legCounts": {
+    "pending": 21
+   },
+   "legs": [
+    {
+     "title": "ATL Hawks vs. DEN Nuggets",
+     "pick": "Nuggets",
+     "side": "NO",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-18T02:00:00Z",
+     "indicativePrice": 0.775,
+     "league": "NBA"
+    },
+    {
+     "title": "ATL Hawks vs. DEN Nuggets",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-18T02:00:00Z",
+     "indicativePrice": 0.805,
+     "league": "NBA"
+    },
+    {
+     "title": "ATL Hawks vs. DEN Nuggets",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-18T02:00:00Z",
+     "indicativePrice": 0.665,
+     "league": "NBA"
+    },
+    {
+     "title": "ATL Hawks vs. DEN Nuggets",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-18T02:00:00Z",
+     "indicativePrice": 0.535,
+     "league": "NBA"
+    },
+    {
+     "title": "ATL Hawks vs. DEN Nuggets",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-18T02:00:00Z",
+     "indicativePrice": 0.805,
+     "league": "NBA"
+    },
+    {
+     "title": "ATL Hawks vs. DEN Nuggets",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-18T02:00:00Z",
+     "indicativePrice": 0.865,
+     "league": "NBA"
+    },
+    {
+     "title": "ATL Hawks vs. DEN Nuggets",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-18T02:00:00Z",
+     "indicativePrice": 0.865,
+     "league": "NBA"
+    },
+    {
+     "title": "ATL Hawks vs. DEN Nuggets",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-18T02:00:00Z",
+     "indicativePrice": 0.775,
+     "league": "NBA"
+    },
+    {
+     "title": "ATL Hawks vs. DEN Nuggets",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-18T02:00:00Z",
+     "indicativePrice": 0.845,
+     "league": "NBA"
+    },
+    {
+     "title": "ATL Hawks vs. DEN Nuggets",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-18T02:00:00Z",
+     "indicativePrice": 0.84,
+     "league": "NBA"
+    },
+    {
+     "title": "ATL Hawks vs. DEN Nuggets",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-18T02:00:00Z",
+     "indicativePrice": 0.675,
+     "league": "NBA"
+    },
+    {
+     "title": "ATL Hawks vs. DEN Nuggets",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-18T02:00:00Z",
+     "indicativePrice": 0.815,
+     "league": "NBA"
+    },
+    {
+     "title": "ATL Hawks vs. DEN Nuggets",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-18T02:00:00Z",
+     "indicativePrice": 0.925,
+     "league": "NBA"
+    },
+    {
+     "title": "ATL Hawks vs. DEN Nuggets",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-18T02:00:00Z",
+     "indicativePrice": 0.845,
+     "league": "NBA"
+    },
+    {
+     "title": "ATL Hawks vs. DEN Nuggets",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-18T02:00:00Z",
+     "indicativePrice": 0.875,
+     "league": "NBA"
+    },
+    {
+     "title": "ATL Hawks vs. DEN Nuggets",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-18T02:00:00Z",
+     "indicativePrice": 0.845,
+     "league": "NBA"
+    },
+    {
+     "title": "ATL Hawks vs. DEN Nuggets",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-18T02:00:00Z",
+     "indicativePrice": 0.805,
+     "league": "NBA"
+    },
+    {
+     "title": "ATL Hawks vs. DEN Nuggets",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-18T02:00:00Z",
+     "indicativePrice": 0.835,
+     "league": "NBA"
+    },
+    {
+     "title": "ATL Hawks vs. DEN Nuggets",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-18T02:00:00Z",
+     "indicativePrice": 0.765,
+     "league": "NBA"
+    },
+    {
+     "title": "ATL Hawks vs. DEN Nuggets",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-18T02:00:00Z",
+     "indicativePrice": 0.685,
+     "league": "NBA"
+    },
+    {
+     "title": "ATL Hawks vs. DEN Nuggets",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-18T02:00:00Z",
+     "indicativePrice": 0.675,
+     "league": "NBA"
+    }
+   ],
+   "expired": false,
+   "positionUpdatedAt": "2026-12-18T02:31:53.010Z"
+  }
+ ],
  "priceBasis": "currentPrice = Polymarket cashValue / shares; entryPrice = average fill price excluding fees (costPerShare). unrealizedPnlUsd = cashValue - cost (cost includes fees)."
 }
