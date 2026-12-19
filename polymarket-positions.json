@@ -1,7 +1,7 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-19T02:59:46.192Z",
+ "updatedAt": "2026-12-19T03:01:17.772Z",
  "ok": true,
  "accounts": [
   {
@@ -34,8 +34,8 @@
    "unrealizedPnlUsd": 3.16,
    "priceMove": 0.007,
    "legCounts": {
-    "pending": 26,
-    "won": 9,
+    "pending": 21,
+    "won": 14,
     "indeterminate": 3
    },
    "legs": [
@@ -46,7 +46,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-19T01:00:00Z",
-     "indicativePrice": 0.915,
+     "indicativePrice": 0.95,
      "league": "NBA"
     },
     {
@@ -63,7 +63,7 @@
      "title": "GS Warriors vs. TOR Raptors",
      "pick": "+15.50",
      "side": "YES",
-     "state": "pending",
+     "state": "won",
      "live": false,
      "startTime": "2026-12-19T00:00:00Z",
      "indicativePrice": 0.99,
@@ -156,7 +156,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-19T01:00:00Z",
-     "indicativePrice": 0.96,
+     "indicativePrice": 0.99,
      "league": "NBA"
     },
     {
@@ -226,7 +226,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-19T01:00:00Z",
-     "indicativePrice": 0.915,
+     "indicativePrice": 0.935,
      "league": "NBA"
     },
     {
@@ -383,7 +383,7 @@
      "title": "UTA Jazz vs. BOS Celtics",
      "pick": "No",
      "side": "NO",
-     "state": "pending",
+     "state": "won",
      "live": false,
      "startTime": "2026-12-19T00:30:00Z",
      "indicativePrice": 0.98,
@@ -393,7 +393,7 @@
      "title": "UTA Jazz vs. BOS Celtics",
      "pick": "No",
      "side": "NO",
-     "state": "pending",
+     "state": "won",
      "live": false,
      "startTime": "2026-12-19T00:30:00Z",
      "indicativePrice": 0.99,
@@ -403,7 +403,7 @@
      "title": "UTA Jazz vs. BOS Celtics",
      "pick": "No",
      "side": "NO",
-     "state": "pending",
+     "state": "won",
      "live": false,
      "startTime": "2026-12-19T00:30:00Z",
      "indicativePrice": 0.99,
@@ -413,7 +413,7 @@
      "title": "UTA Jazz vs. BOS Celtics",
      "pick": "No",
      "side": "NO",
-     "state": "pending",
+     "state": "won",
      "live": false,
      "startTime": "2026-12-19T00:30:00Z",
      "indicativePrice": 0.94,
