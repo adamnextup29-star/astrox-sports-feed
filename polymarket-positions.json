@@ -1,7 +1,7 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-19T02:20:15.982Z",
+ "updatedAt": "2026-12-19T02:21:47.602Z",
  "ok": true,
  "accounts": [
   {
@@ -34,7 +34,8 @@
    "unrealizedPnlUsd": 3.16,
    "priceMove": 0.007,
    "legCounts": {
-    "pending": 35,
+    "pending": 34,
+    "won": 1,
     "indeterminate": 3
    },
    "legs": [
@@ -55,7 +56,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-19T00:30:00Z",
-     "indicativePrice": 0.9,
+     "indicativePrice": 0.87,
      "league": "NBA"
     },
     {
@@ -75,7 +76,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-19T01:00:00Z",
-     "indicativePrice": 0.95,
+     "indicativePrice": 0.945,
      "league": "NBA"
     },
     {
@@ -85,17 +86,17 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-19T00:00:00Z",
-     "indicativePrice": 0.99,
+     "indicativePrice": 0.94,
      "league": "NBA"
     },
     {
      "title": "OKC Thunder vs. CHA Hornets",
      "pick": "+13.50",
      "side": "YES",
-     "state": "pending",
-     "live": true,
+     "state": "won",
+     "live": false,
      "startTime": "2026-12-19T00:00:00Z",
-     "indicativePrice": 0.98,
+     "indicativePrice": 0.99,
      "league": "NBA"
     },
     {
@@ -283,7 +284,7 @@
      "pick": "No",
      "side": "NO",
      "state": "pending",
-     "live": true,
+     "live": false,
      "startTime": "2026-12-19T00:00:00Z",
      "indicativePrice": 0.98,
      "league": "NBA"
@@ -293,7 +294,7 @@
      "pick": "No",
      "side": "NO",
      "state": "pending",
-     "live": true,
+     "live": false,
      "startTime": "2026-12-19T00:00:00Z",
      "indicativePrice": 0.98,
      "league": "NBA"
@@ -303,9 +304,9 @@
      "pick": "No",
      "side": "NO",
      "state": "pending",
-     "live": true,
+     "live": false,
      "startTime": "2026-12-19T00:00:00Z",
-     "indicativePrice": 0.965,
+     "indicativePrice": 0.99,
      "league": "NBA"
     },
     {
