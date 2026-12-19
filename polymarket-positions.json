@@ -1,7 +1,7 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-19T03:02:49.425Z",
+ "updatedAt": "2026-12-19T03:04:21.097Z",
  "ok": true,
  "accounts": [
   {
@@ -34,8 +34,9 @@
    "unrealizedPnlUsd": 3.16,
    "priceMove": 0.007,
    "legCounts": {
-    "pending": 21,
-    "won": 14,
+    "pending": 19,
+    "won": 15,
+    "lost": 1,
     "indeterminate": 3
    },
    "legs": [
@@ -46,7 +47,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-19T01:00:00Z",
-     "indicativePrice": 0.965,
+     "indicativePrice": 0.9,
      "league": "NBA"
     },
     {
@@ -54,7 +55,7 @@
      "pick": "+17.50",
      "side": "YES",
      "state": "pending",
-     "live": true,
+     "live": false,
      "startTime": "2026-12-19T00:30:00Z",
      "indicativePrice": 0.99,
      "league": "NBA"
@@ -126,7 +127,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-19T01:00:00Z",
-     "indicativePrice": 0.99,
+     "indicativePrice": 0.965,
      "league": "NBA"
     },
     {
@@ -184,7 +185,7 @@
      "pick": "No",
      "side": "NO",
      "state": "pending",
-     "live": true,
+     "live": false,
      "startTime": "2026-12-19T00:30:00Z",
      "indicativePrice": 0.99,
      "league": "NBA"
@@ -194,7 +195,7 @@
      "pick": "No",
      "side": "NO",
      "state": "pending",
-     "live": true,
+     "live": false,
      "startTime": "2026-12-19T00:30:00Z",
      "indicativePrice": 0.97,
      "league": "NBA"
@@ -203,7 +204,7 @@
      "title": "GS Warriors vs. TOR Raptors",
      "pick": "No",
      "side": "NO",
-     "state": "pending",
+     "state": "won",
      "live": false,
      "startTime": "2026-12-19T00:00:00Z",
      "indicativePrice": 0.99,
@@ -213,7 +214,7 @@
      "title": "GS Warriors vs. TOR Raptors",
      "pick": "No",
      "side": "NO",
-     "state": "pending",
+     "state": "lost",
      "live": false,
      "startTime": "2026-12-19T00:00:00Z",
      "indicativePrice": 0.22,
@@ -226,7 +227,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-19T01:00:00Z",
-     "indicativePrice": 0.94,
+     "indicativePrice": 0.945,
      "league": "NBA"
     },
     {
