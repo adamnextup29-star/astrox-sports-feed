@@ -1,7 +1,7 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-20T06:45:52.904Z",
+ "updatedAt": "2026-12-20T06:59:30.518Z",
  "ok": true,
  "accounts": [
   {
@@ -26,13 +26,13 @@
    "shares": 4.9,
    "entryPrice": 0.22,
    "avgPriceInclFees": 0.232,
-   "currentPrice": 0.16,
+   "currentPrice": 0.02,
    "costBasisUsd": 1.14,
    "baseCostUsd": 1.08,
    "feesUsd": 0.06,
-   "currentValueUsd": 0.78,
-   "unrealizedPnlUsd": -0.35,
-   "priceMove": -0.06,
+   "currentValueUsd": 0.1,
+   "unrealizedPnlUsd": -1.04,
+   "priceMove": -0.2,
    "legCounts": {},
    "legs": [],
    "expired": false,
