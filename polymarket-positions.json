@@ -1,7 +1,7 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-20T01:42:03.226Z",
+ "updatedAt": "2026-12-20T01:43:34.696Z",
  "ok": true,
  "accounts": [
   {
@@ -95,7 +95,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-20T01:00:00Z",
-     "indicativePrice": 0.76,
+     "indicativePrice": 0.8,
      "league": "NBA"
     },
     {
@@ -125,7 +125,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-20T01:00:00Z",
-     "indicativePrice": 0.875,
+     "indicativePrice": 0.87,
      "league": "NBA"
     },
     {
@@ -155,27 +155,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-20T01:00:00Z",
-     "indicativePrice": 0.9,
-     "league": "NBA"
-    },
-    {
-     "title": "CHI Bulls vs. DAL Mavericks",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-20T01:00:00Z",
-     "indicativePrice": 0.775,
-     "league": "NBA"
-    },
-    {
-     "title": "CHI Bulls vs. DAL Mavericks",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-20T01:00:00Z",
-     "indicativePrice": 0.87,
+     "indicativePrice": 0.895,
      "league": "NBA"
     },
     {
@@ -195,7 +175,27 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-20T01:00:00Z",
-     "indicativePrice": 0.7,
+     "indicativePrice": 0.88,
+     "league": "NBA"
+    },
+    {
+     "title": "CHI Bulls vs. DAL Mavericks",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-20T01:00:00Z",
+     "indicativePrice": 0.795,
+     "league": "NBA"
+    },
+    {
+     "title": "CHI Bulls vs. DAL Mavericks",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-20T01:00:00Z",
+     "indicativePrice": 0.62,
      "league": "NBA"
     }
    ],
