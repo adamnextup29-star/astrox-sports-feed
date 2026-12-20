@@ -1,7 +1,7 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-20T19:58:29.124Z",
+ "updatedAt": "2026-12-20T20:00:00.548Z",
  "ok": true,
  "accounts": [
   {
