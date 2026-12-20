@@ -1,13 +1,13 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-20T23:24:06.450Z",
+ "updatedAt": "2026-12-20T23:25:38.096Z",
  "ok": true,
  "accounts": [
   {
    "account": "sports",
    "ok": true,
-   "openCount": 0
+   "openCount": 1
   },
   {
    "account": "main",
@@ -15,7 +15,332 @@
    "error": "HTTP 401 (API key rejected)"
   }
  ],
- "openCount": 0,
- "positions": [],
+ "openCount": 1,
+ "positions": [
+  {
+   "id": "crossd-a62a9162bfb15183",
+   "account": "sports",
+   "kind": "combo",
+   "title": "30-leg combo · GS Warriors vs. MIL Bucks",
+   "side": "Combo (Yes)",
+   "shares": 100,
+   "entryPrice": 0.002,
+   "avgPriceInclFees": 0.002,
+   "currentPrice": 0.002,
+   "costBasisUsd": 0.23,
+   "baseCostUsd": 0.2,
+   "feesUsd": 0.03,
+   "currentValueUsd": 0.2,
+   "unrealizedPnlUsd": -0.03,
+   "priceMove": 0,
+   "legCounts": {
+    "pending": 30
+   },
+   "legs": [
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "Warriors",
+     "side": "YES",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.65,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.725,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.905,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.825,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.925,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.885,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.49,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.775,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.585,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.68,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.715,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.655,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.73,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.855,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.785,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.605,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.875,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.8,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.485,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.77,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.795,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.705,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.72,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.67,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.875,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.805,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.93,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.935,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.905,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.85,
+     "league": "NBA"
+    }
+   ],
+   "expired": false,
+   "positionUpdatedAt": "2026-12-20T23:24:38.738Z"
+  }
+ ],
  "priceBasis": "currentPrice = Polymarket cashValue / shares; entryPrice = average fill price excluding fees (costPerShare). unrealizedPnlUsd = cashValue - cost (cost includes fees)."
 }
