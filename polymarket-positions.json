@@ -1,13 +1,13 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-20T07:24:24.487Z",
+ "updatedAt": "2026-12-20T07:26:56.248Z",
  "ok": true,
  "accounts": [
   {
    "account": "sports",
    "ok": true,
-   "openCount": 1
+   "openCount": 0
   },
   {
    "account": "main",
@@ -15,29 +15,7 @@
    "error": "HTTP 401 (API key rejected)"
   }
  ],
- "openCount": 1,
- "positions": [
-  {
-   "id": "aec-valorant-sen-100t-2026-12-20",
-   "account": "sports",
-   "kind": "single",
-   "title": "Sentinels vs. 100 Thieves",
-   "side": "Sentinels",
-   "shares": 4.9,
-   "entryPrice": 0.22,
-   "avgPriceInclFees": 0.232,
-   "currentPrice": 0.01,
-   "costBasisUsd": 1.14,
-   "baseCostUsd": 1.08,
-   "feesUsd": 0.06,
-   "currentValueUsd": 0.05,
-   "unrealizedPnlUsd": -1.09,
-   "priceMove": -0.21,
-   "legCounts": {},
-   "legs": [],
-   "expired": false,
-   "positionUpdatedAt": "2026-12-20T06:37:30.670Z"
-  }
- ],
+ "openCount": 0,
+ "positions": [],
  "priceBasis": "currentPrice = Polymarket cashValue / shares; entryPrice = average fill price excluding fees (costPerShare). unrealizedPnlUsd = cashValue - cost (cost includes fees)."
 }
