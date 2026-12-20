@@ -1,7 +1,7 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-20T03:05:47.155Z",
+ "updatedAt": "2026-12-20T03:08:27.404Z",
  "ok": true,
  "accounts": [
   {
@@ -56,7 +56,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-20T01:00:00Z",
-     "indicativePrice": 0.965,
+     "indicativePrice": 0.97,
      "league": "NBA"
     },
     {
@@ -86,57 +86,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-20T01:00:00Z",
-     "indicativePrice": 0.81,
-     "league": "NBA"
-    },
-    {
-     "title": "CHI Bulls vs. DAL Mavericks",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-20T01:00:00Z",
-     "indicativePrice": 0.98,
-     "league": "NBA"
-    },
-    {
-     "title": "CHI Bulls vs. DAL Mavericks",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-20T01:00:00Z",
-     "indicativePrice": 0.975,
-     "league": "NBA"
-    },
-    {
-     "title": "CHI Bulls vs. DAL Mavericks",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-20T01:00:00Z",
-     "indicativePrice": 0.965,
-     "league": "NBA"
-    },
-    {
-     "title": "CHI Bulls vs. DAL Mavericks",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "won",
-     "live": true,
-     "startTime": "2026-12-20T01:00:00Z",
-     "indicativePrice": 0.99,
-     "league": "NBA"
-    },
-    {
-     "title": "CHI Bulls vs. DAL Mavericks",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-20T01:00:00Z",
-     "indicativePrice": 0.095,
+     "indicativePrice": 0.96,
      "league": "NBA"
     },
     {
@@ -166,7 +116,57 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-20T01:00:00Z",
-     "indicativePrice": 0.835,
+     "indicativePrice": 0.965,
+     "league": "NBA"
+    },
+    {
+     "title": "CHI Bulls vs. DAL Mavericks",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "won",
+     "live": true,
+     "startTime": "2026-12-20T01:00:00Z",
+     "indicativePrice": 0.99,
+     "league": "NBA"
+    },
+    {
+     "title": "CHI Bulls vs. DAL Mavericks",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-20T01:00:00Z",
+     "indicativePrice": 0.09,
+     "league": "NBA"
+    },
+    {
+     "title": "CHI Bulls vs. DAL Mavericks",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-20T01:00:00Z",
+     "indicativePrice": 0.985,
+     "league": "NBA"
+    },
+    {
+     "title": "CHI Bulls vs. DAL Mavericks",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-20T01:00:00Z",
+     "indicativePrice": 0.98,
+     "league": "NBA"
+    },
+    {
+     "title": "CHI Bulls vs. DAL Mavericks",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-20T01:00:00Z",
+     "indicativePrice": 0.99,
      "league": "NBA"
     },
     {
