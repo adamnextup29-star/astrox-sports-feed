@@ -1,13 +1,13 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-21T02:54:47.371Z",
+ "updatedAt": "2026-12-21T03:06:30.904Z",
  "ok": true,
  "accounts": [
   {
    "account": "sports",
    "ok": true,
-   "openCount": 5
+   "openCount": 4
   },
   {
    "account": "main",
@@ -15,7 +15,7 @@
    "error": "HTTP 401 (API key rejected)"
   }
  ],
- "openCount": 5,
+ "openCount": 4,
  "positions": [
   {
    "id": "crossd-07bdd6a118174b88",
@@ -44,7 +44,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.85,
+     "indicativePrice": 0.925,
      "league": "NBA"
     },
     {
@@ -54,7 +54,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.38,
+     "indicativePrice": 0.96,
      "league": "NBA"
     },
     {
@@ -64,7 +64,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.075,
+     "indicativePrice": 0.535,
      "league": "NBA"
     },
     {
@@ -74,7 +74,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.01,
+     "indicativePrice": 0.145,
      "league": "NBA"
     },
     {
@@ -94,7 +94,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.38,
+     "indicativePrice": 0.33,
      "league": "NBA"
     }
    ],
@@ -118,7 +118,8 @@
    "unrealizedPnlUsd": -0.42,
    "priceMove": -0.0002,
    "legCounts": {
-    "pending": 7
+    "pending": 6,
+    "won": 1
    },
    "legs": [
     {
@@ -128,7 +129,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.85,
+     "indicativePrice": 0.925,
      "league": "NBA"
     },
     {
@@ -138,7 +139,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.16,
+     "indicativePrice": 0.54,
      "league": "NBA"
     },
     {
@@ -148,7 +149,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.075,
+     "indicativePrice": 0.535,
      "league": "NBA"
     },
     {
@@ -168,7 +169,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.52,
+     "indicativePrice": 0.6,
      "league": "NBA"
     },
     {
@@ -178,14 +179,14 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.01,
+     "indicativePrice": 0.145,
      "league": "NBA"
     },
     {
      "title": "GS Warriors vs. MIL Bucks",
      "pick": "Yes",
      "side": "YES",
-     "state": "pending",
+     "state": "won",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
      "indicativePrice": 0.96,
@@ -201,16 +202,16 @@
    "kind": "combo",
    "title": "5-leg combo · GS Warriors vs. MIL Bucks",
    "side": "Combo (Yes)",
-   "shares": 0.31,
-   "entryPrice": 0,
-   "avgPriceInclFees": 0.094,
-   "currentPrice": 0.0939,
-   "costBasisUsd": 0.03,
-   "baseCostUsd": 0,
-   "feesUsd": 0,
-   "currentValueUsd": 0.03,
-   "unrealizedPnlUsd": 0,
-   "priceMove": 0.0939,
+   "shares": 148.99,
+   "entryPrice": 0.12,
+   "avgPriceInclFees": 0.131,
+   "currentPrice": 0.1191,
+   "costBasisUsd": 19.59,
+   "baseCostUsd": 17.86,
+   "feesUsd": 1.73,
+   "currentValueUsd": 17.74,
+   "unrealizedPnlUsd": -1.84,
+   "priceMove": -0.0009,
    "legCounts": {
     "pending": 5
    },
@@ -222,7 +223,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.85,
+     "indicativePrice": 0.925,
      "league": "NBA"
     },
     {
@@ -232,7 +233,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.61,
+     "indicativePrice": 0.67,
      "league": "NBA"
     },
     {
@@ -242,7 +243,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.645,
+     "indicativePrice": 0.56,
      "league": "NBA"
     },
     {
@@ -252,7 +253,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.31,
+     "indicativePrice": 0.99,
      "league": "NBA"
     },
     {
@@ -262,328 +263,12 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.62,
+     "indicativePrice": 0.67,
      "league": "NBA"
     }
    ],
    "expired": false,
-   "positionUpdatedAt": "2026-12-21T02:54:18.024Z"
-  },
-  {
-   "id": "crossd-9322f0cf21579ff4",
-   "account": "sports",
-   "kind": "combo",
-   "title": "29-leg combo · OKC Thunder vs. ATL Hawks",
-   "side": "Combo (Yes)",
-   "shares": 400.9,
-   "entryPrice": 0.022,
-   "avgPriceInclFees": 0.025,
-   "currentPrice": 0.0192,
-   "costBasisUsd": 10,
-   "baseCostUsd": 8.91,
-   "feesUsd": 1.09,
-   "currentValueUsd": 7.7,
-   "unrealizedPnlUsd": -2.3,
-   "priceMove": -0.0028,
-   "legCounts": {
-    "won": 21,
-    "pending": 6,
-    "lost": 2
-   },
-   "legs": [
-    {
-     "title": "OKC Thunder vs. ATL Hawks",
-     "pick": "Thunder",
-     "side": "YES",
-     "state": "won",
-     "live": false,
-     "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.99,
-     "league": "NBA"
-    },
-    {
-     "title": "OKC Thunder vs. ATL Hawks",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": false,
-     "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.01,
-     "league": "NBA"
-    },
-    {
-     "title": "OKC Thunder vs. ATL Hawks",
-     "pick": "No",
-     "side": "NO",
-     "state": "won",
-     "live": false,
-     "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.99,
-     "league": "NBA"
-    },
-    {
-     "title": "OKC Thunder vs. ATL Hawks",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "won",
-     "live": false,
-     "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.99,
-     "league": "NBA"
-    },
-    {
-     "title": "OKC Thunder vs. ATL Hawks",
-     "pick": "No",
-     "side": "NO",
-     "state": "won",
-     "live": false,
-     "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.99,
-     "league": "NBA"
-    },
-    {
-     "title": "OKC Thunder vs. ATL Hawks",
-     "pick": "No",
-     "side": "NO",
-     "state": "won",
-     "live": false,
-     "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.99,
-     "league": "NBA"
-    },
-    {
-     "title": "OKC Thunder vs. ATL Hawks",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": false,
-     "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.05,
-     "league": "NBA"
-    },
-    {
-     "title": "OKC Thunder vs. ATL Hawks",
-     "pick": "No",
-     "side": "NO",
-     "state": "won",
-     "live": false,
-     "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.98,
-     "league": "NBA"
-    },
-    {
-     "title": "OKC Thunder vs. ATL Hawks",
-     "pick": "No",
-     "side": "NO",
-     "state": "lost",
-     "live": false,
-     "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.01,
-     "league": "NBA"
-    },
-    {
-     "title": "OKC Thunder vs. ATL Hawks",
-     "pick": "No",
-     "side": "NO",
-     "state": "won",
-     "live": false,
-     "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.99,
-     "league": "NBA"
-    },
-    {
-     "title": "OKC Thunder vs. ATL Hawks",
-     "pick": "No",
-     "side": "NO",
-     "state": "won",
-     "live": false,
-     "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.99,
-     "league": "NBA"
-    },
-    {
-     "title": "OKC Thunder vs. ATL Hawks",
-     "pick": "No",
-     "side": "NO",
-     "state": "won",
-     "live": false,
-     "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.99,
-     "league": "NBA"
-    },
-    {
-     "title": "OKC Thunder vs. ATL Hawks",
-     "pick": "No",
-     "side": "NO",
-     "state": "won",
-     "live": false,
-     "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.99,
-     "league": "NBA"
-    },
-    {
-     "title": "OKC Thunder vs. ATL Hawks",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": false,
-     "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.03,
-     "league": "NBA"
-    },
-    {
-     "title": "OKC Thunder vs. ATL Hawks",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "won",
-     "live": false,
-     "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.99,
-     "league": "NBA"
-    },
-    {
-     "title": "OKC Thunder vs. ATL Hawks",
-     "pick": "No",
-     "side": "NO",
-     "state": "lost",
-     "live": false,
-     "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.35,
-     "league": "NBA"
-    },
-    {
-     "title": "OKC Thunder vs. ATL Hawks",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "won",
-     "live": false,
-     "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.98,
-     "league": "NBA"
-    },
-    {
-     "title": "OKC Thunder vs. ATL Hawks",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": false,
-     "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.11,
-     "league": "NBA"
-    },
-    {
-     "title": "OKC Thunder vs. ATL Hawks",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "won",
-     "live": false,
-     "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.99,
-     "league": "NBA"
-    },
-    {
-     "title": "OKC Thunder vs. ATL Hawks",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "won",
-     "live": false,
-     "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.97,
-     "league": "NBA"
-    },
-    {
-     "title": "OKC Thunder vs. ATL Hawks",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "won",
-     "live": false,
-     "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.99,
-     "league": "NBA"
-    },
-    {
-     "title": "OKC Thunder vs. ATL Hawks",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "won",
-     "live": false,
-     "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.99,
-     "league": "NBA"
-    },
-    {
-     "title": "OKC Thunder vs. ATL Hawks",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "won",
-     "live": false,
-     "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.99,
-     "league": "NBA"
-    },
-    {
-     "title": "OKC Thunder vs. ATL Hawks",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": false,
-     "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.96,
-     "league": "NBA"
-    },
-    {
-     "title": "OKC Thunder vs. ATL Hawks",
-     "pick": "No",
-     "side": "NO",
-     "state": "won",
-     "live": false,
-     "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.99,
-     "league": "NBA"
-    },
-    {
-     "title": "OKC Thunder vs. ATL Hawks",
-     "pick": "No",
-     "side": "NO",
-     "state": "won",
-     "live": false,
-     "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.95,
-     "league": "NBA"
-    },
-    {
-     "title": "OKC Thunder vs. ATL Hawks",
-     "pick": "No",
-     "side": "NO",
-     "state": "won",
-     "live": false,
-     "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.99,
-     "league": "NBA"
-    },
-    {
-     "title": "OKC Thunder vs. ATL Hawks",
-     "pick": "No",
-     "side": "NO",
-     "state": "won",
-     "live": false,
-     "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.95,
-     "league": "NBA"
-    },
-    {
-     "title": "OKC Thunder vs. ATL Hawks",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": false,
-     "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.05,
-     "league": "NBA"
-    }
-   ],
-   "expired": false,
-   "positionUpdatedAt": "2026-12-21T00:42:44.940Z"
+   "positionUpdatedAt": "2026-12-21T02:56:13.375Z"
   },
   {
    "id": "crossd-d96e71add14b6391",
@@ -612,7 +297,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.85,
+     "indicativePrice": 0.925,
      "league": "NBA"
     },
     {
@@ -632,7 +317,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.25,
+     "indicativePrice": 0.245,
      "league": "NBA"
     },
     {
@@ -642,7 +327,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.33,
+     "indicativePrice": 0.76,
      "league": "NBA"
     },
     {
@@ -652,7 +337,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.01,
+     "indicativePrice": 0.145,
      "league": "NBA"
     }
    ],
