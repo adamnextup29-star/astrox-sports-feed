@@ -1,7 +1,7 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-21T04:02:51.910Z",
+ "updatedAt": "2026-12-21T04:10:30.975Z",
  "ok": true,
  "accounts": [
   {
@@ -26,13 +26,13 @@
    "shares": 4.2,
    "entryPrice": 0.67,
    "avgPriceInclFees": 0.684,
-   "currentPrice": 0.65,
+   "currentPrice": 0.61,
    "costBasisUsd": 2.87,
    "baseCostUsd": 2.81,
    "feesUsd": 0.06,
-   "currentValueUsd": 2.73,
-   "unrealizedPnlUsd": -0.14,
-   "priceMove": -0.02,
+   "currentValueUsd": 2.56,
+   "unrealizedPnlUsd": -0.31,
+   "priceMove": -0.06,
    "legCounts": {},
    "legs": [],
    "expired": false,
@@ -47,13 +47,13 @@
    "shares": 740,
    "entryPrice": 0.012,
    "avgPriceInclFees": 0.014,
-   "currentPrice": 0.012,
+   "currentPrice": 0.014,
    "costBasisUsd": 10,
    "baseCostUsd": 8.88,
    "feesUsd": 1.12,
-   "currentValueUsd": 8.88,
-   "unrealizedPnlUsd": -1.12,
-   "priceMove": 0,
+   "currentValueUsd": 10.36,
+   "unrealizedPnlUsd": 0.36,
+   "priceMove": 0.002,
    "legCounts": {
     "pending": 12
    },
@@ -65,7 +65,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T03:00:00Z",
-     "indicativePrice": 0.645,
+     "indicativePrice": 0.6,
      "league": "NBA"
     },
     {
@@ -85,77 +85,67 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T03:00:00Z",
+     "indicativePrice": 0.66,
+     "league": "NBA"
+    },
+    {
+     "title": "IND Pacers vs. LA Clippers",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-21T03:00:00Z",
+     "indicativePrice": 0.86,
+     "league": "NBA"
+    },
+    {
+     "title": "IND Pacers vs. LA Clippers",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-21T03:00:00Z",
+     "indicativePrice": 0.69,
+     "league": "NBA"
+    },
+    {
+     "title": "IND Pacers vs. LA Clippers",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-21T03:00:00Z",
+     "indicativePrice": 0.125,
+     "league": "NBA"
+    },
+    {
+     "title": "IND Pacers vs. LA Clippers",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-21T03:00:00Z",
+     "indicativePrice": 0.985,
+     "league": "NBA"
+    },
+    {
+     "title": "IND Pacers vs. LA Clippers",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-21T03:00:00Z",
+     "indicativePrice": 0.6,
+     "league": "NBA"
+    },
+    {
+     "title": "IND Pacers vs. LA Clippers",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-21T03:00:00Z",
      "indicativePrice": 0.735,
-     "league": "NBA"
-    },
-    {
-     "title": "IND Pacers vs. LA Clippers",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-21T03:00:00Z",
-     "indicativePrice": 0.85,
-     "league": "NBA"
-    },
-    {
-     "title": "IND Pacers vs. LA Clippers",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-21T03:00:00Z",
-     "indicativePrice": 0.825,
-     "league": "NBA"
-    },
-    {
-     "title": "IND Pacers vs. LA Clippers",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-21T03:00:00Z",
-     "indicativePrice": 0.165,
-     "league": "NBA"
-    },
-    {
-     "title": "IND Pacers vs. LA Clippers",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-21T03:00:00Z",
-     "indicativePrice": 0.945,
-     "league": "NBA"
-    },
-    {
-     "title": "IND Pacers vs. LA Clippers",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-21T03:00:00Z",
-     "indicativePrice": 0.665,
-     "league": "NBA"
-    },
-    {
-     "title": "IND Pacers vs. LA Clippers",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-21T03:00:00Z",
-     "indicativePrice": 0.625,
-     "league": "NBA"
-    },
-    {
-     "title": "IND Pacers vs. LA Clippers",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-21T03:00:00Z",
-     "indicativePrice": 0.74,
      "league": "NBA"
     },
     {
@@ -175,7 +165,17 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T03:00:00Z",
-     "indicativePrice": 0.545,
+     "indicativePrice": 0.985,
+     "league": "NBA"
+    },
+    {
+     "title": "IND Pacers vs. LA Clippers",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-21T03:00:00Z",
+     "indicativePrice": 0.57,
      "league": "NBA"
     }
    ],
