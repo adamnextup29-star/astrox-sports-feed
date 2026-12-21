@@ -1,13 +1,13 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-21T05:08:16.091Z",
+ "updatedAt": "2026-12-21T05:10:57.100Z",
  "ok": true,
  "accounts": [
   {
    "account": "sports",
    "ok": true,
-   "openCount": 2
+   "openCount": 1
   },
   {
    "account": "main",
@@ -15,29 +15,8 @@
    "error": "HTTP 401 (API key rejected)"
   }
  ],
- "openCount": 2,
+ "openCount": 1,
  "positions": [
-  {
-   "id": "aec-nba-ind-lac-2026-12-20",
-   "account": "sports",
-   "kind": "single",
-   "title": "IND Pacers vs. LA Clippers",
-   "side": "Pacers",
-   "shares": 4.2,
-   "entryPrice": 0.67,
-   "avgPriceInclFees": 0.684,
-   "currentPrice": 0.83,
-   "costBasisUsd": 2.87,
-   "baseCostUsd": 2.81,
-   "feesUsd": 0.06,
-   "currentValueUsd": 3.49,
-   "unrealizedPnlUsd": 0.61,
-   "priceMove": 0.16,
-   "legCounts": {},
-   "legs": [],
-   "expired": false,
-   "positionUpdatedAt": "2026-12-21T03:37:38.913Z"
-  },
   {
    "id": "crossd-8ada383bcfd13711",
    "account": "sports",
@@ -66,7 +45,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T03:00:00Z",
-     "indicativePrice": 0.825,
+     "indicativePrice": 0.815,
      "league": "NBA"
     },
     {
@@ -96,7 +75,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T03:00:00Z",
-     "indicativePrice": 0.625,
+     "indicativePrice": 0.655,
      "league": "NBA"
     },
     {
@@ -106,7 +85,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T03:00:00Z",
-     "indicativePrice": 0.505,
+     "indicativePrice": 0.485,
      "league": "NBA"
     },
     {
@@ -116,7 +95,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T03:00:00Z",
-     "indicativePrice": 0.35,
+     "indicativePrice": 0.315,
      "league": "NBA"
     },
     {
@@ -136,7 +115,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T03:00:00Z",
-     "indicativePrice": 0.225,
+     "indicativePrice": 0.21,
      "league": "NBA"
     },
     {
@@ -146,7 +125,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T03:00:00Z",
-     "indicativePrice": 0.775,
+     "indicativePrice": 0.78,
      "league": "NBA"
     },
     {
