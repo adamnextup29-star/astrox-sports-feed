@@ -1,7 +1,7 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-21T13:31:30.578Z",
+ "updatedAt": "2026-12-21T13:33:02.162Z",
  "ok": true,
  "accounts": [
   {
@@ -324,7 +324,7 @@
      "state": "pending",
      "live": false,
      "startTime": "2026-12-22T00:00:00Z",
-     "indicativePrice": 0.93,
+     "indicativePrice": 0.92,
      "league": "NBA"
     },
     {
