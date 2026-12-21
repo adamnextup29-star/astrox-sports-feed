@@ -1,7 +1,7 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-21T01:14:16.675Z",
+ "updatedAt": "2026-12-21T01:15:48.446Z",
  "ok": true,
  "accounts": [
   {
@@ -44,7 +44,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.705,
+     "indicativePrice": 0.69,
      "league": "NBA"
     },
     {
@@ -54,7 +54,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.71,
+     "indicativePrice": 0.7,
      "league": "NBA"
     },
     {
@@ -64,7 +64,7 @@
      "state": "pending",
      "live": false,
      "startTime": "2026-12-21T03:00:00Z",
-     "indicativePrice": 0.635,
+     "indicativePrice": 0.63,
      "league": "NBA"
     },
     {
@@ -74,7 +74,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.54,
+     "indicativePrice": 0.545,
      "league": "NBA"
     },
     {
@@ -84,7 +84,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.845,
+     "indicativePrice": 0.84,
      "league": "NBA"
     },
     {
@@ -94,7 +94,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-20T23:00:00Z",
-     "indicativePrice": 0.99,
+     "indicativePrice": 0.985,
      "league": "NBA"
     },
     {
@@ -104,7 +104,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-20T23:00:00Z",
-     "indicativePrice": 0.575,
+     "indicativePrice": 0.585,
      "league": "NBA"
     },
     {
@@ -124,7 +124,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.465,
+     "indicativePrice": 0.46,
      "league": "NBA"
     },
     {
@@ -144,7 +144,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-20T23:00:00Z",
-     "indicativePrice": 0.595,
+     "indicativePrice": 0.64,
      "league": "NBA"
     }
    ],
@@ -178,7 +178,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.71,
+     "indicativePrice": 0.7,
      "league": "NBA"
     },
     {
@@ -188,7 +188,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.205,
+     "indicativePrice": 0.36,
      "league": "NBA"
     },
     {
@@ -198,7 +198,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.2,
+     "indicativePrice": 0.26,
      "league": "NBA"
     },
     {
@@ -208,7 +208,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.75,
+     "indicativePrice": 0.69,
      "league": "NBA"
     },
     {
@@ -218,7 +218,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.84,
+     "indicativePrice": 0.81,
      "league": "NBA"
     },
     {
@@ -228,7 +228,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.11,
+     "indicativePrice": 0.145,
      "league": "NBA"
     },
     {
@@ -238,7 +238,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.86,
+     "indicativePrice": 0.92,
      "league": "NBA"
     }
    ],
@@ -272,7 +272,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.54,
+     "indicativePrice": 0.545,
      "league": "NBA"
     },
     {
@@ -312,7 +312,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.92,
+     "indicativePrice": 0.95,
      "league": "NBA"
     },
     {
@@ -352,7 +352,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.315,
+     "indicativePrice": 0.32,
      "league": "NBA"
     },
     {
@@ -432,7 +432,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.795,
+     "indicativePrice": 0.79,
      "league": "NBA"
     },
     {
@@ -472,7 +472,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.735,
+     "indicativePrice": 0.73,
      "league": "NBA"
     },
     {
@@ -586,37 +586,37 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.7,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.79,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.895,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-21T01:00:00Z",
      "indicativePrice": 0.71,
-     "league": "NBA"
-    },
-    {
-     "title": "GS Warriors vs. MIL Bucks",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.78,
-     "league": "NBA"
-    },
-    {
-     "title": "GS Warriors vs. MIL Bucks",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.885,
-     "league": "NBA"
-    },
-    {
-     "title": "GS Warriors vs. MIL Bucks",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.65,
      "league": "NBA"
     },
     {
@@ -646,7 +646,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.235,
+     "indicativePrice": 0.275,
      "league": "NBA"
     },
     {
@@ -656,7 +656,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.875,
+     "indicativePrice": 0.885,
      "league": "NBA"
     },
     {
@@ -666,7 +666,17 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.43,
+     "indicativePrice": 0.39,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.78,
      "league": "NBA"
     },
     {
@@ -686,17 +696,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.775,
-     "league": "NBA"
-    },
-    {
-     "title": "GS Warriors vs. MIL Bucks",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.605,
+     "indicativePrice": 0.51,
      "league": "NBA"
     },
     {
@@ -716,7 +716,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.79,
+     "indicativePrice": 0.795,
      "league": "NBA"
     },
     {
@@ -726,7 +726,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.75,
+     "indicativePrice": 0.83,
      "league": "NBA"
     },
     {
@@ -736,13 +736,53 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.48,
+     "indicativePrice": 0.42,
      "league": "NBA"
     },
     {
      "title": "GS Warriors vs. MIL Bucks",
      "pick": "Yes",
      "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.935,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.79,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.415,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.61,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "No",
+     "side": "NO",
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
@@ -751,52 +791,12 @@
     },
     {
      "title": "GS Warriors vs. MIL Bucks",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.79,
-     "league": "NBA"
-    },
-    {
-     "title": "GS Warriors vs. MIL Bucks",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.535,
-     "league": "NBA"
-    },
-    {
-     "title": "GS Warriors vs. MIL Bucks",
      "pick": "No",
      "side": "NO",
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.53,
-     "league": "NBA"
-    },
-    {
-     "title": "GS Warriors vs. MIL Bucks",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.91,
-     "league": "NBA"
-    },
-    {
-     "title": "GS Warriors vs. MIL Bucks",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.665,
+     "indicativePrice": 0.395,
      "league": "NBA"
     },
     {
@@ -816,7 +816,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.4,
+     "indicativePrice": 0.345,
      "league": "NBA"
     },
     {
@@ -866,7 +866,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.95,
+     "indicativePrice": 0.945,
      "league": "NBA"
     },
     {
@@ -876,7 +876,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.845,
+     "indicativePrice": 0.6,
      "league": "NBA"
     }
    ],
@@ -910,7 +910,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.54,
+     "indicativePrice": 0.545,
      "league": "NBA"
     },
     {
@@ -930,7 +930,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.795,
+     "indicativePrice": 0.8,
      "league": "NBA"
     },
     {
@@ -1000,7 +1000,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.795,
+     "indicativePrice": 0.79,
      "league": "NBA"
     },
     {
@@ -1030,7 +1030,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.41,
+     "indicativePrice": 0.405,
      "league": "NBA"
     },
     {
@@ -1040,7 +1040,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.985,
+     "indicativePrice": 0.98,
      "league": "NBA"
     },
     {
@@ -1114,7 +1114,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.705,
+     "indicativePrice": 0.69,
      "league": "NBA"
     },
     {
@@ -1124,7 +1124,7 @@
      "state": "pending",
      "live": false,
      "startTime": "2026-12-21T03:00:00Z",
-     "indicativePrice": 0.635,
+     "indicativePrice": 0.63,
      "league": "NBA"
     },
     {
@@ -1134,7 +1134,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.46,
+     "indicativePrice": 0.455,
      "league": "NBA"
     },
     {
@@ -1144,7 +1144,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T00:00:00Z",
-     "indicativePrice": 0.845,
+     "indicativePrice": 0.84,
      "league": "NBA"
     },
     {
@@ -1154,7 +1154,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.895,
+     "indicativePrice": 0.905,
      "league": "NBA"
     },
     {
@@ -1174,7 +1174,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.91,
+     "indicativePrice": 0.935,
      "league": "NBA"
     },
     {
@@ -1184,7 +1184,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.95,
+     "indicativePrice": 0.945,
      "league": "NBA"
     },
     {
