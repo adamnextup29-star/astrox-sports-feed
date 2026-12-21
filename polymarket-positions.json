@@ -1,7 +1,7 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-21T02:48:16.879Z",
+ "updatedAt": "2026-12-21T02:52:10.864Z",
  "ok": true,
  "accounts": [
   {
@@ -44,7 +44,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.815,
+     "indicativePrice": 0.885,
      "league": "NBA"
     },
     {
@@ -54,7 +54,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.385,
+     "indicativePrice": 0.335,
      "league": "NBA"
     },
     {
@@ -74,7 +74,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.035,
+     "indicativePrice": 0.04,
      "league": "NBA"
     },
     {
@@ -94,7 +94,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.4,
+     "indicativePrice": 0.265,
      "league": "NBA"
     }
    ],
@@ -128,7 +128,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.815,
+     "indicativePrice": 0.885,
      "league": "NBA"
     },
     {
@@ -138,7 +138,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.135,
+     "indicativePrice": 0.12,
      "league": "NBA"
     },
     {
@@ -168,7 +168,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.435,
+     "indicativePrice": 0.52,
      "league": "NBA"
     },
     {
@@ -178,7 +178,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.035,
+     "indicativePrice": 0.04,
      "league": "NBA"
     },
     {
@@ -212,8 +212,8 @@
    "unrealizedPnlUsd": -2.3,
    "priceMove": -0.0028,
    "legCounts": {
-    "won": 20,
-    "pending": 7,
+    "won": 21,
+    "pending": 6,
     "lost": 2
    },
    "legs": [
@@ -491,7 +491,7 @@
      "title": "OKC Thunder vs. ATL Hawks",
      "pick": "No",
      "side": "NO",
-     "state": "pending",
+     "state": "won",
      "live": false,
      "startTime": "2026-12-21T00:00:00Z",
      "indicativePrice": 0.95,
@@ -538,7 +538,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.815,
+     "indicativePrice": 0.885,
      "league": "NBA"
     },
     {
@@ -558,16 +558,6 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.365,
-     "league": "NBA"
-    },
-    {
-     "title": "GS Warriors vs. MIL Bucks",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-21T01:00:00Z",
      "indicativePrice": 0.29,
      "league": "NBA"
     },
@@ -578,7 +568,17 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-21T01:00:00Z",
-     "indicativePrice": 0.035,
+     "indicativePrice": 0.2,
+     "league": "NBA"
+    },
+    {
+     "title": "GS Warriors vs. MIL Bucks",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-21T01:00:00Z",
+     "indicativePrice": 0.04,
      "league": "NBA"
     }
    ],
