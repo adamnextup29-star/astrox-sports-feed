@@ -1,13 +1,13 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-21T03:28:55.823Z",
+ "updatedAt": "2026-12-21T03:39:25.961Z",
  "ok": true,
  "accounts": [
   {
    "account": "sports",
    "ok": true,
-   "openCount": 1
+   "openCount": 3
   },
   {
    "account": "main",
@@ -15,8 +15,29 @@
    "error": "HTTP 401 (API key rejected)"
   }
  ],
- "openCount": 1,
+ "openCount": 3,
  "positions": [
+  {
+   "id": "aec-nba-ind-lac-2026-12-20",
+   "account": "sports",
+   "kind": "single",
+   "title": "IND Pacers vs. LA Clippers",
+   "side": "Pacers",
+   "shares": 4.2,
+   "entryPrice": 0.67,
+   "avgPriceInclFees": 0.684,
+   "currentPrice": 0.69,
+   "costBasisUsd": 2.87,
+   "baseCostUsd": 2.81,
+   "feesUsd": 0.06,
+   "currentValueUsd": 2.9,
+   "unrealizedPnlUsd": 0.02,
+   "priceMove": 0.02,
+   "legCounts": {},
+   "legs": [],
+   "expired": false,
+   "positionUpdatedAt": "2026-12-21T03:37:38.913Z"
+  },
   {
    "id": "crossd-07bdd6a118174b88",
    "account": "sports",
@@ -34,7 +55,8 @@
    "unrealizedPnlUsd": -6.51,
    "priceMove": -0.0061,
    "legCounts": {
-    "pending": 6
+    "pending": 5,
+    "won": 1
    },
    "legs": [
     {
@@ -81,7 +103,7 @@
      "title": "GS Warriors vs. MIL Bucks",
      "pick": "Yes",
      "side": "YES",
-     "state": "pending",
+     "state": "won",
      "live": false,
      "startTime": "2026-12-21T01:00:00Z",
      "indicativePrice": 0.99,
@@ -100,6 +122,150 @@
    ],
    "expired": false,
    "positionUpdatedAt": "2026-12-21T02:17:22.818Z"
+  },
+  {
+   "id": "crossd-8ada383bcfd13711",
+   "account": "sports",
+   "kind": "combo",
+   "title": "12-leg combo · IND Pacers vs. LA Clippers",
+   "side": "Combo (Yes)",
+   "shares": 740,
+   "entryPrice": 0.012,
+   "avgPriceInclFees": 0.014,
+   "currentPrice": 0.012,
+   "costBasisUsd": 10,
+   "baseCostUsd": 8.88,
+   "feesUsd": 1.12,
+   "currentValueUsd": 8.88,
+   "unrealizedPnlUsd": -1.12,
+   "priceMove": 0,
+   "legCounts": {
+    "pending": 12
+   },
+   "legs": [
+    {
+     "title": "IND Pacers vs. LA Clippers",
+     "pick": "Pacers",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-21T03:00:00Z",
+     "indicativePrice": 0.68,
+     "league": "NBA"
+    },
+    {
+     "title": "IND Pacers vs. LA Clippers",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-21T03:00:00Z",
+     "indicativePrice": 0.49,
+     "league": "NBA"
+    },
+    {
+     "title": "IND Pacers vs. LA Clippers",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-21T03:00:00Z",
+     "indicativePrice": 0.74,
+     "league": "NBA"
+    },
+    {
+     "title": "IND Pacers vs. LA Clippers",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-21T03:00:00Z",
+     "indicativePrice": 0.675,
+     "league": "NBA"
+    },
+    {
+     "title": "IND Pacers vs. LA Clippers",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-21T03:00:00Z",
+     "indicativePrice": 0.685,
+     "league": "NBA"
+    },
+    {
+     "title": "IND Pacers vs. LA Clippers",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-21T03:00:00Z",
+     "indicativePrice": 0.355,
+     "league": "NBA"
+    },
+    {
+     "title": "IND Pacers vs. LA Clippers",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-21T03:00:00Z",
+     "indicativePrice": 0.81,
+     "league": "NBA"
+    },
+    {
+     "title": "IND Pacers vs. LA Clippers",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-21T03:00:00Z",
+     "indicativePrice": 0.69,
+     "league": "NBA"
+    },
+    {
+     "title": "IND Pacers vs. LA Clippers",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-21T03:00:00Z",
+     "indicativePrice": 0.81,
+     "league": "NBA"
+    },
+    {
+     "title": "IND Pacers vs. LA Clippers",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-21T03:00:00Z",
+     "indicativePrice": 0.835,
+     "league": "NBA"
+    },
+    {
+     "title": "IND Pacers vs. LA Clippers",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-21T03:00:00Z",
+     "indicativePrice": 0.805,
+     "league": "NBA"
+    },
+    {
+     "title": "IND Pacers vs. LA Clippers",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-21T03:00:00Z",
+     "indicativePrice": 0.555,
+     "league": "NBA"
+    }
+   ],
+   "expired": false,
+   "positionUpdatedAt": "2026-12-21T03:31:40.802Z"
   }
  ],
  "priceBasis": "currentPrice = Polymarket cashValue / shares; entryPrice = average fill price excluding fees (costPerShare). unrealizedPnlUsd = cashValue - cost (cost includes fees)."
