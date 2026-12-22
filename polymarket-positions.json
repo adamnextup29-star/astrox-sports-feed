@@ -1,7 +1,7 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-22T05:25:35.667Z",
+ "updatedAt": "2026-12-22T05:27:07.842Z",
  "ok": true,
  "accounts": [
   {
@@ -34,8 +34,8 @@
    "unrealizedPnlUsd": -0.06,
    "priceMove": 0.0004,
    "legCounts": {
-    "pending": 23,
-    "won": 2,
+    "pending": 22,
+    "won": 3,
     "lost": 1
    },
    "legs": [
@@ -146,7 +146,7 @@
      "state": "pending",
      "live": false,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.685,
+     "indicativePrice": 0.47,
      "league": "NBA"
     },
     {
@@ -253,7 +253,7 @@
      "title": "IND Pacers vs. LA Lakers",
      "pick": "Yes",
      "side": "YES",
-     "state": "pending",
+     "state": "won",
      "live": false,
      "startTime": "2026-12-22T03:00:00Z",
      "indicativePrice": 0.99,
@@ -286,7 +286,7 @@
      "state": "pending",
      "live": false,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.035,
+     "indicativePrice": 0.03,
      "league": "NBA"
     },
     {
