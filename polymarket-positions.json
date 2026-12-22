@@ -1,7 +1,7 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-22T03:21:00.189Z",
+ "updatedAt": "2026-12-22T03:22:53.677Z",
  "ok": true,
  "accounts": [
   {
@@ -95,7 +95,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T01:00:00Z",
-     "indicativePrice": 0.785,
+     "indicativePrice": 0.52,
      "league": "NBA"
     },
     {
@@ -105,7 +105,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.615,
+     "indicativePrice": 0.61,
      "league": "NBA"
     },
     {
@@ -115,7 +115,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.865,
+     "indicativePrice": 0.86,
      "league": "NBA"
     },
     {
@@ -125,7 +125,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.715,
+     "indicativePrice": 0.71,
      "league": "NBA"
     },
     {
@@ -155,7 +155,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.855,
+     "indicativePrice": 0.89,
      "league": "NBA"
     },
     {
@@ -165,7 +165,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.485,
+     "indicativePrice": 0.465,
      "league": "NBA"
     },
     {
@@ -185,7 +185,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.685,
+     "indicativePrice": 0.68,
      "league": "NBA"
     },
     {
@@ -195,7 +195,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.77,
+     "indicativePrice": 0.815,
      "league": "NBA"
     },
     {
@@ -205,7 +205,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.775,
+     "indicativePrice": 0.74,
      "league": "NBA"
     },
     {
@@ -215,7 +215,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.74,
+     "indicativePrice": 0.81,
      "league": "NBA"
     },
     {
@@ -249,8 +249,8 @@
    "unrealizedPnlUsd": -0.65,
    "priceMove": -0.0004,
    "legCounts": {
-    "won": 3,
-    "pending": 20
+    "won": 4,
+    "pending": 19
    },
    "legs": [
     {
@@ -300,7 +300,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T01:00:00Z",
-     "indicativePrice": 0.215,
+     "indicativePrice": 0.48,
      "league": "NBA"
     },
     {
@@ -320,7 +320,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.395,
+     "indicativePrice": 0.4,
      "league": "NBA"
     },
     {
@@ -330,7 +330,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.455,
+     "indicativePrice": 0.46,
      "league": "NBA"
     },
     {
@@ -340,7 +340,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.625,
+     "indicativePrice": 0.52,
      "league": "NBA"
     },
     {
@@ -350,7 +350,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.685,
+     "indicativePrice": 0.68,
      "league": "NBA"
     },
     {
@@ -360,7 +360,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.405,
+     "indicativePrice": 0.42,
      "league": "NBA"
     },
     {
@@ -370,7 +370,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.905,
+     "indicativePrice": 0.9,
      "league": "NBA"
     },
     {
@@ -380,7 +380,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.74,
+     "indicativePrice": 0.81,
      "league": "NBA"
     },
     {
@@ -390,7 +390,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T01:00:00Z",
-     "indicativePrice": 0.13,
+     "indicativePrice": 0.185,
      "league": "NBA"
     },
     {
@@ -400,7 +400,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T01:00:00Z",
-     "indicativePrice": 0.585,
+     "indicativePrice": 0.99,
      "league": "NBA"
     },
     {
@@ -420,7 +420,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T01:00:00Z",
-     "indicativePrice": 0.585,
+     "indicativePrice": 0.6,
      "league": "NBA"
     },
     {
@@ -430,7 +430,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T01:00:00Z",
-     "indicativePrice": 0.28,
+     "indicativePrice": 0.01,
      "league": "NBA"
     },
     {
@@ -467,7 +467,7 @@
      "title": "PHO Suns vs. MIN Timberwolves",
      "pick": "Yes",
      "side": "YES",
-     "state": "pending",
+     "state": "won",
      "live": true,
      "startTime": "2026-12-22T01:00:00Z",
      "indicativePrice": 0.99,
@@ -524,7 +524,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.845,
+     "indicativePrice": 0.83,
      "league": "NBA"
     },
     {
@@ -534,7 +534,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.555,
+     "indicativePrice": 0.55,
      "league": "NBA"
     },
     {
@@ -544,7 +544,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.615,
+     "indicativePrice": 0.61,
      "league": "NBA"
     },
     {
@@ -554,7 +554,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.805,
+     "indicativePrice": 0.86,
      "league": "NBA"
     },
     {
@@ -564,7 +564,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.865,
+     "indicativePrice": 0.86,
      "league": "NBA"
     },
     {
@@ -574,7 +574,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.455,
+     "indicativePrice": 0.46,
      "league": "NBA"
     },
     {
@@ -584,7 +584,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.875,
+     "indicativePrice": 0.85,
      "league": "NBA"
     },
     {
@@ -614,7 +614,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.855,
+     "indicativePrice": 0.89,
      "league": "NBA"
     },
     {
@@ -634,7 +634,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.685,
+     "indicativePrice": 0.68,
      "league": "NBA"
     },
     {
@@ -644,7 +644,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.515,
+     "indicativePrice": 0.52,
      "league": "NBA"
     },
     {
@@ -664,7 +664,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.74,
+     "indicativePrice": 0.81,
      "league": "NBA"
     },
     {
@@ -674,7 +674,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.845,
+     "indicativePrice": 0.86,
      "league": "NBA"
     }
    ],
