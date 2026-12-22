@@ -1,13 +1,13 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-22T02:28:26.900Z",
+ "updatedAt": "2026-12-22T02:29:59.244Z",
  "ok": true,
  "accounts": [
   {
    "account": "sports",
    "ok": true,
-   "openCount": 3
+   "openCount": 1
   },
   {
    "account": "main",
@@ -15,29 +15,8 @@
    "error": "HTTP 401 (API key rejected)"
   }
  ],
- "openCount": 3,
+ "openCount": 1,
  "positions": [
-  {
-   "id": "astatc-nba-phi-cha-2026-12-21-pts-cobwhi-gte15",
-   "account": "sports",
-   "kind": "single",
-   "title": "PHI 76ers vs. CHA Hornets",
-   "side": "Yes",
-   "shares": 0.61,
-   "entryPrice": 0,
-   "avgPriceInclFees": 0.1459,
-   "currentPrice": 0.94,
-   "costBasisUsd": 0.09,
-   "baseCostUsd": 0,
-   "feesUsd": 0,
-   "currentValueUsd": 0.57,
-   "unrealizedPnlUsd": 0.48,
-   "priceMove": 0.94,
-   "legCounts": {},
-   "legs": [],
-   "expired": false,
-   "positionUpdatedAt": "2026-12-22T02:25:17.761Z"
-  },
   {
    "id": "crossd-dde4be84292d8080",
    "account": "sports",
@@ -55,7 +34,8 @@
    "unrealizedPnlUsd": -1.48,
    "priceMove": 0.0009,
    "legCounts": {
-    "pending": 10
+    "pending": 9,
+    "won": 1
    },
    "legs": [
     {
@@ -65,7 +45,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T00:30:00Z",
-     "indicativePrice": 0.955,
+     "indicativePrice": 0.97,
      "league": "NBA"
     },
     {
@@ -75,7 +55,7 @@
      "state": "pending",
      "live": false,
      "startTime": "2026-12-22T03:30:00Z",
-     "indicativePrice": 0.795,
+     "indicativePrice": 0.79,
      "league": "NBA"
     },
     {
@@ -95,7 +75,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T01:00:00Z",
-     "indicativePrice": 0.81,
+     "indicativePrice": 0.79,
      "league": "NBA"
     },
     {
@@ -105,14 +85,14 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T01:00:00Z",
-     "indicativePrice": 0.79,
+     "indicativePrice": 0.85,
      "league": "NBA"
     },
     {
      "title": "NY Knicks vs. CLE Cavaliers",
      "pick": "Cavaliers",
      "side": "NO",
-     "state": "pending",
+     "state": "won",
      "live": false,
      "startTime": "2026-12-22T00:00:00Z",
      "indicativePrice": 0.99,
@@ -135,7 +115,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T01:00:00Z",
-     "indicativePrice": 0.55,
+     "indicativePrice": 0.505,
      "league": "NBA"
     },
     {
@@ -145,7 +125,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T00:30:00Z",
-     "indicativePrice": 0.955,
+     "indicativePrice": 0.97,
      "league": "NBA"
     },
     {
@@ -153,7 +133,7 @@
      "pick": "Magic",
      "side": "NO",
      "state": "pending",
-     "live": true,
+     "live": false,
      "startTime": "2026-12-22T00:00:00Z",
      "indicativePrice": 0.99,
      "league": "NBA"
@@ -161,130 +141,6 @@
    ],
    "expired": false,
    "positionUpdatedAt": "2026-12-22T02:22:57.372Z"
-  },
-  {
-   "id": "crossd-f42727db04d71003",
-   "account": "sports",
-   "kind": "combo",
-   "title": "10-leg combo · CHI Bulls vs. MIA Heat + DEN Nuggets vs. LA Clippers + IND Pacers vs. LA Lakers +7 more",
-   "side": "Combo (Yes)",
-   "shares": 135.92,
-   "entryPrice": 0.062,
-   "avgPriceInclFees": 0.069,
-   "currentPrice": 0.0001,
-   "costBasisUsd": 9.38,
-   "baseCostUsd": 8.44,
-   "feesUsd": 0.94,
-   "currentValueUsd": 0.01,
-   "unrealizedPnlUsd": -9.37,
-   "priceMove": -0.0619,
-   "legCounts": {
-    "pending": 10
-   },
-   "legs": [
-    {
-     "title": "CHI Bulls vs. MIA Heat",
-     "pick": "Heat",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-22T00:30:00Z",
-     "indicativePrice": 0.955,
-     "league": "NBA"
-    },
-    {
-     "title": "DEN Nuggets vs. LA Clippers",
-     "pick": "Nuggets",
-     "side": "YES",
-     "state": "pending",
-     "live": false,
-     "startTime": "2026-12-22T03:30:00Z",
-     "indicativePrice": 0.795,
-     "league": "NBA"
-    },
-    {
-     "title": "IND Pacers vs. LA Lakers",
-     "pick": "Lakers",
-     "side": "NO",
-     "state": "pending",
-     "live": false,
-     "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.785,
-     "league": "NBA"
-    },
-    {
-     "title": "MEM Grizzlies vs. NO Pelicans",
-     "pick": "Grizzlies",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-22T01:00:00Z",
-     "indicativePrice": 0.81,
-     "league": "NBA"
-    },
-    {
-     "title": "MIL Bucks vs. SA Spurs",
-     "pick": "Spurs",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-22T01:00:00Z",
-     "indicativePrice": 0.79,
-     "league": "NBA"
-    },
-    {
-     "title": "NY Knicks vs. CLE Cavaliers",
-     "pick": "Cavaliers",
-     "side": "NO",
-     "state": "pending",
-     "live": false,
-     "startTime": "2026-12-22T00:00:00Z",
-     "indicativePrice": 0.99,
-     "league": "NBA"
-    },
-    {
-     "title": "PHI 76ers vs. CHA Hornets",
-     "pick": "76ers",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-22T00:00:00Z",
-     "indicativePrice": 0.01,
-     "league": "NBA"
-    },
-    {
-     "title": "PHO Suns vs. MIN Timberwolves",
-     "pick": "Timberwolves",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-22T01:00:00Z",
-     "indicativePrice": 0.55,
-     "league": "NBA"
-    },
-    {
-     "title": "POR Trail Blazers vs. BKN Nets",
-     "pick": "Trail Blazers",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-22T00:30:00Z",
-     "indicativePrice": 0.045,
-     "league": "NBA"
-    },
-    {
-     "title": "SAC Kings vs. ORL Magic",
-     "pick": "Magic",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-22T00:00:00Z",
-     "indicativePrice": 0.99,
-     "league": "NBA"
-    }
-   ],
-   "expired": false,
-   "positionUpdatedAt": "2026-12-22T01:00:56.696Z"
   }
  ],
  "priceBasis": "currentPrice = Polymarket cashValue / shares; entryPrice = average fill price excluding fees (costPerShare). unrealizedPnlUsd = cashValue - cost (cost includes fees)."
