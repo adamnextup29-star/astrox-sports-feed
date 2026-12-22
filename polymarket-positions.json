@@ -1,7 +1,7 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-22T04:59:25.955Z",
+ "updatedAt": "2026-12-22T05:04:09.757Z",
  "ok": true,
  "accounts": [
   {
@@ -45,7 +45,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.57,
+     "indicativePrice": 0.45,
      "league": "NBA"
     },
     {
@@ -55,7 +55,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.915,
+     "indicativePrice": 0.935,
      "league": "NBA"
     },
     {
@@ -65,7 +65,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.095,
+     "indicativePrice": 0.105,
      "league": "NBA"
     },
     {
@@ -95,7 +95,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.98,
+     "indicativePrice": 0.99,
      "league": "NBA"
     },
     {
@@ -105,7 +105,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.615,
+     "indicativePrice": 0.68,
      "league": "NBA"
     },
     {
@@ -125,7 +125,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.115,
+     "indicativePrice": 0.095,
      "league": "NBA"
     },
     {
@@ -135,7 +135,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.795,
+     "indicativePrice": 0.865,
      "league": "NBA"
     },
     {
@@ -155,7 +155,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.795,
+     "indicativePrice": 0.935,
      "league": "NBA"
     },
     {
@@ -165,7 +165,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.62,
+     "indicativePrice": 0.645,
      "league": "NBA"
     },
     {
@@ -175,7 +175,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.905,
+     "indicativePrice": 0.925,
      "league": "NBA"
     },
     {
@@ -185,7 +185,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.555,
+     "indicativePrice": 0.425,
      "league": "NBA"
     },
     {
@@ -195,7 +195,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.535,
+     "indicativePrice": 0.225,
      "league": "NBA"
     },
     {
@@ -235,7 +235,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.935,
+     "indicativePrice": 0.965,
      "league": "NBA"
     },
     {
@@ -245,7 +245,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.15,
+     "indicativePrice": 0.1,
      "league": "NBA"
     },
     {
@@ -255,17 +255,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.9,
-     "league": "NBA"
-    },
-    {
-     "title": "IND Pacers vs. LA Lakers",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.74,
+     "indicativePrice": 0.85,
      "league": "NBA"
     },
     {
@@ -280,12 +270,22 @@
     },
     {
      "title": "IND Pacers vs. LA Lakers",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-22T03:00:00Z",
+     "indicativePrice": 0.29,
+     "league": "NBA"
+    },
+    {
+     "title": "IND Pacers vs. LA Lakers",
      "pick": "Yes",
      "side": "YES",
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.42,
+     "indicativePrice": 0.36,
      "league": "NBA"
     },
     {
