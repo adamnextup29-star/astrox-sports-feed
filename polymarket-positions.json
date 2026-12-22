@@ -1,7 +1,7 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-22T02:29:59.244Z",
+ "updatedAt": "2026-12-22T02:31:32.068Z",
  "ok": true,
  "accounts": [
   {
@@ -34,8 +34,8 @@
    "unrealizedPnlUsd": -1.48,
    "priceMove": 0.0009,
    "legCounts": {
-    "pending": 9,
-    "won": 1
+    "pending": 8,
+    "won": 2
    },
    "legs": [
     {
@@ -45,7 +45,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T00:30:00Z",
-     "indicativePrice": 0.97,
+     "indicativePrice": 0.98,
      "league": "NBA"
     },
     {
@@ -55,7 +55,7 @@
      "state": "pending",
      "live": false,
      "startTime": "2026-12-22T03:30:00Z",
-     "indicativePrice": 0.79,
+     "indicativePrice": 0.795,
      "league": "NBA"
     },
     {
@@ -65,7 +65,7 @@
      "state": "pending",
      "live": false,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.785,
+     "indicativePrice": 0.775,
      "league": "NBA"
     },
     {
@@ -85,7 +85,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T01:00:00Z",
-     "indicativePrice": 0.85,
+     "indicativePrice": 0.89,
      "league": "NBA"
     },
     {
@@ -103,7 +103,7 @@
      "pick": "Hornets",
      "side": "NO",
      "state": "pending",
-     "live": true,
+     "live": false,
      "startTime": "2026-12-22T00:00:00Z",
      "indicativePrice": 0.99,
      "league": "NBA"
@@ -115,7 +115,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T01:00:00Z",
-     "indicativePrice": 0.505,
+     "indicativePrice": 0.46,
      "league": "NBA"
     },
     {
@@ -132,7 +132,7 @@
      "title": "SAC Kings vs. ORL Magic",
      "pick": "Magic",
      "side": "NO",
-     "state": "pending",
+     "state": "won",
      "live": false,
      "startTime": "2026-12-22T00:00:00Z",
      "indicativePrice": 0.99,
