@@ -1,13 +1,13 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-22T18:15:40.740Z",
+ "updatedAt": "2026-12-22T18:17:13.281Z",
  "ok": true,
  "accounts": [
   {
    "account": "sports",
    "ok": true,
-   "openCount": 0
+   "openCount": 1
   },
   {
    "account": "main",
@@ -15,7 +15,132 @@
    "error": "HTTP 401 (API key rejected)"
   }
  ],
- "openCount": 0,
- "positions": [],
+ "openCount": 1,
+ "positions": [
+  {
+   "id": "crossd-58da0eca75f6f092",
+   "account": "sports",
+   "kind": "combo",
+   "title": "10-leg combo · DAL Mavericks vs. GS Warriors + DET Pistons vs. OKC Thunder",
+   "side": "Combo (Yes)",
+   "shares": 93.63,
+   "entryPrice": 0.044,
+   "avgPriceInclFees": 0.049,
+   "currentPrice": 0.044,
+   "costBasisUsd": 4.6,
+   "baseCostUsd": 4.12,
+   "feesUsd": 0.48,
+   "currentValueUsd": 4.12,
+   "unrealizedPnlUsd": -0.48,
+   "priceMove": 0,
+   "legCounts": {
+    "pending": 10
+   },
+   "legs": [
+    {
+     "title": "DAL Mavericks vs. GS Warriors",
+     "pick": "Mavericks",
+     "side": "YES",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-23T03:30:00Z",
+     "indicativePrice": 0.425,
+     "league": "NBA"
+    },
+    {
+     "title": "DET Pistons vs. OKC Thunder",
+     "pick": "Thunder",
+     "side": "NO",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-23T01:00:00Z",
+     "indicativePrice": 0.525,
+     "league": "NBA"
+    },
+    {
+     "title": "DAL Mavericks vs. GS Warriors",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-23T03:30:00Z",
+     "indicativePrice": 0.695,
+     "league": "NBA"
+    },
+    {
+     "title": "DAL Mavericks vs. GS Warriors",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-23T03:30:00Z",
+     "indicativePrice": 0.725,
+     "league": "NBA"
+    },
+    {
+     "title": "DAL Mavericks vs. GS Warriors",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-23T03:30:00Z",
+     "indicativePrice": 0.82,
+     "league": "NBA"
+    },
+    {
+     "title": "DAL Mavericks vs. GS Warriors",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-23T03:30:00Z",
+     "indicativePrice": 0.45,
+     "league": "NBA"
+    },
+    {
+     "title": "DAL Mavericks vs. GS Warriors",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-23T03:30:00Z",
+     "indicativePrice": 0.73,
+     "league": "NBA"
+    },
+    {
+     "title": "DET Pistons vs. OKC Thunder",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-23T01:00:00Z",
+     "indicativePrice": 0.755,
+     "league": "NBA"
+    },
+    {
+     "title": "DET Pistons vs. OKC Thunder",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-23T01:00:00Z",
+     "indicativePrice": 0.835,
+     "league": "NBA"
+    },
+    {
+     "title": "DET Pistons vs. OKC Thunder",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": false,
+     "startTime": "2026-12-23T01:00:00Z",
+     "indicativePrice": 0.79,
+     "league": "NBA"
+    }
+   ],
+   "expired": false,
+   "positionUpdatedAt": "2026-12-22T18:16:25.332Z"
+  }
+ ],
  "priceBasis": "currentPrice = Polymarket cashValue / shares; entryPrice = average fill price excluding fees (costPerShare). unrealizedPnlUsd = cashValue - cost (cost includes fees)."
 }
