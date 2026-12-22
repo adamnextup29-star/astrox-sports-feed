@@ -1,7 +1,7 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-22T11:23:20.589Z",
+ "updatedAt": "2026-12-22T11:25:32.308Z",
  "ok": true,
  "accounts": [
   {
@@ -12,7 +12,7 @@
   {
    "account": "main",
    "ok": false,
-   "error": "HTTP 401 (API key rejected)"
+   "error": "timeout"
   }
  ],
  "openCount": 0,
