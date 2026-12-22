@@ -1,13 +1,13 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-22T03:43:06.983Z",
+ "updatedAt": "2026-12-22T03:45:13.389Z",
  "ok": true,
  "accounts": [
   {
    "account": "sports",
    "ok": true,
-   "openCount": 4
+   "openCount": 3
   },
   {
    "account": "main",
@@ -15,224 +15,8 @@
    "error": "HTTP 401 (API key rejected)"
   }
  ],
- "openCount": 4,
+ "openCount": 3,
  "positions": [
-  {
-   "id": "crossd-508e5874e607e242",
-   "account": "sports",
-   "kind": "combo",
-   "title": "19-leg combo · CHI Bulls vs. MIA Heat + DEN Nuggets vs. LA Clippers + IND Pacers vs. LA Lakers +3 more",
-   "side": "Combo (Yes)",
-   "shares": 319.42,
-   "entryPrice": 0.014,
-   "avgPriceInclFees": 0.016,
-   "currentPrice": 0.0139,
-   "costBasisUsd": 5,
-   "baseCostUsd": 4.44,
-   "feesUsd": 0.56,
-   "currentValueUsd": 4.44,
-   "unrealizedPnlUsd": -0.56,
-   "priceMove": -0.0001,
-   "legCounts": {
-    "won": 3,
-    "pending": 15,
-    "lost": 1
-   },
-   "legs": [
-    {
-     "title": "CHI Bulls vs. MIA Heat",
-     "pick": "Heat",
-     "side": "NO",
-     "state": "won",
-     "live": false,
-     "startTime": "2026-12-22T00:30:00Z",
-     "indicativePrice": 0.99,
-     "league": "NBA"
-    },
-    {
-     "title": "DEN Nuggets vs. LA Clippers",
-     "pick": "Nuggets",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-22T03:30:00Z",
-     "indicativePrice": 0.85,
-     "league": "NBA"
-    },
-    {
-     "title": "IND Pacers vs. LA Lakers",
-     "pick": "Lakers",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.85,
-     "league": "NBA"
-    },
-    {
-     "title": "MEM Grizzlies vs. NO Pelicans",
-     "pick": "Grizzlies",
-     "side": "YES",
-     "state": "won",
-     "live": false,
-     "startTime": "2026-12-22T01:00:00Z",
-     "indicativePrice": 0.99,
-     "league": "NBA"
-    },
-    {
-     "title": "MIL Bucks vs. SA Spurs",
-     "pick": "Spurs",
-     "side": "NO",
-     "state": "won",
-     "live": false,
-     "startTime": "2026-12-22T01:00:00Z",
-     "indicativePrice": 0.99,
-     "league": "NBA"
-    },
-    {
-     "title": "PHO Suns vs. MIN Timberwolves",
-     "pick": "Timberwolves",
-     "side": "NO",
-     "state": "lost",
-     "live": false,
-     "startTime": "2026-12-22T01:00:00Z",
-     "indicativePrice": 0.01,
-     "league": "NBA"
-    },
-    {
-     "title": "IND Pacers vs. LA Lakers",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.53,
-     "league": "NBA"
-    },
-    {
-     "title": "IND Pacers vs. LA Lakers",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.99,
-     "league": "NBA"
-    },
-    {
-     "title": "IND Pacers vs. LA Lakers",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.71,
-     "league": "NBA"
-    },
-    {
-     "title": "IND Pacers vs. LA Lakers",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.87,
-     "league": "NBA"
-    },
-    {
-     "title": "IND Pacers vs. LA Lakers",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.5,
-     "league": "NBA"
-    },
-    {
-     "title": "IND Pacers vs. LA Lakers",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.94,
-     "league": "NBA"
-    },
-    {
-     "title": "IND Pacers vs. LA Lakers",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.55,
-     "league": "NBA"
-    },
-    {
-     "title": "IND Pacers vs. LA Lakers",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.85,
-     "league": "NBA"
-    },
-    {
-     "title": "IND Pacers vs. LA Lakers",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.51,
-     "league": "NBA"
-    },
-    {
-     "title": "IND Pacers vs. LA Lakers",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.87,
-     "league": "NBA"
-    },
-    {
-     "title": "IND Pacers vs. LA Lakers",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.83,
-     "league": "NBA"
-    },
-    {
-     "title": "IND Pacers vs. LA Lakers",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.89,
-     "league": "NBA"
-    },
-    {
-     "title": "MIL Bucks vs. SA Spurs",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": false,
-     "startTime": "2026-12-22T01:00:00Z",
-     "indicativePrice": 0.94,
-     "league": "NBA"
-    }
-   ],
-   "expired": false,
-   "positionUpdatedAt": "2026-12-22T02:46:08.399Z"
-  },
   {
    "id": "crossd-a6f229ce1df1a3d2",
    "account": "sports",
@@ -260,7 +44,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.85,
+     "indicativePrice": 0.845,
      "league": "NBA"
     },
     {
@@ -270,7 +54,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.62,
+     "indicativePrice": 0.615,
      "league": "NBA"
     },
     {
@@ -280,7 +64,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.53,
+     "indicativePrice": 0.46,
      "league": "NBA"
     },
     {
@@ -290,7 +74,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.8,
+     "indicativePrice": 0.795,
      "league": "NBA"
     },
     {
@@ -300,7 +84,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.79,
+     "indicativePrice": 0.82,
      "league": "NBA"
     },
     {
@@ -320,7 +104,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.63,
+     "indicativePrice": 0.625,
      "league": "NBA"
     },
     {
@@ -330,7 +114,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.61,
+     "indicativePrice": 0.48,
      "league": "NBA"
     },
     {
@@ -340,7 +124,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.49,
+     "indicativePrice": 0.435,
      "league": "NBA"
     },
     {
@@ -350,7 +134,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.63,
+     "indicativePrice": 0.605,
      "league": "NBA"
     },
     {
@@ -360,7 +144,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.81,
+     "indicativePrice": 0.625,
      "league": "NBA"
     },
     {
@@ -370,7 +154,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.81,
+     "indicativePrice": 0.845,
      "league": "NBA"
     },
     {
@@ -380,7 +164,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.63,
+     "indicativePrice": 0.705,
      "league": "NBA"
     },
     {
@@ -390,7 +174,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.75,
+     "indicativePrice": 0.67,
      "league": "NBA"
     },
     {
@@ -400,7 +184,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.55,
+     "indicativePrice": 0.565,
      "league": "NBA"
     },
     {
@@ -410,7 +194,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.54,
+     "indicativePrice": 0.645,
      "league": "NBA"
     },
     {
@@ -420,7 +204,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.77,
+     "indicativePrice": 0.805,
      "league": "NBA"
     },
     {
@@ -430,7 +214,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.92,
+     "indicativePrice": 0.925,
      "league": "NBA"
     },
     {
@@ -440,7 +224,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.57,
+     "indicativePrice": 0.335,
      "league": "NBA"
     },
     {
@@ -450,7 +234,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.81,
+     "indicativePrice": 0.78,
      "league": "NBA"
     },
     {
@@ -460,7 +244,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.24,
+     "indicativePrice": 0.22,
      "league": "NBA"
     },
     {
@@ -480,7 +264,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.715,
+     "indicativePrice": 0.745,
      "league": "NBA"
     },
     {
@@ -490,7 +274,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.75,
+     "indicativePrice": 0.81,
      "league": "NBA"
     },
     {
@@ -500,7 +284,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.87,
+     "indicativePrice": 0.845,
      "league": "NBA"
     },
     {
@@ -510,7 +294,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.85,
+     "indicativePrice": 0.895,
      "league": "NBA"
     }
    ],
@@ -555,7 +339,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.85,
+     "indicativePrice": 0.845,
      "league": "NBA"
     },
     {
@@ -605,37 +389,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.45,
-     "league": "NBA"
-    },
-    {
-     "title": "IND Pacers vs. LA Lakers",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.61,
-     "league": "NBA"
-    },
-    {
-     "title": "IND Pacers vs. LA Lakers",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.75,
-     "league": "NBA"
-    },
-    {
-     "title": "IND Pacers vs. LA Lakers",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.51,
+     "indicativePrice": 0.445,
      "league": "NBA"
     },
     {
@@ -650,12 +404,22 @@
     },
     {
      "title": "IND Pacers vs. LA Lakers",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-22T03:00:00Z",
+     "indicativePrice": 0.67,
+     "league": "NBA"
+    },
+    {
+     "title": "IND Pacers vs. LA Lakers",
      "pick": "Yes",
      "side": "YES",
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.94,
+     "indicativePrice": 0.48,
      "league": "NBA"
     },
     {
@@ -665,7 +429,27 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.89,
+     "indicativePrice": 0.455,
+     "league": "NBA"
+    },
+    {
+     "title": "IND Pacers vs. LA Lakers",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-22T03:00:00Z",
+     "indicativePrice": 0.945,
+     "league": "NBA"
+    },
+    {
+     "title": "IND Pacers vs. LA Lakers",
+     "pick": "No",
+     "side": "NO",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-22T03:00:00Z",
+     "indicativePrice": 0.865,
      "league": "NBA"
     },
     {
@@ -799,7 +583,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.85,
+     "indicativePrice": 0.845,
      "league": "NBA"
     },
     {
@@ -809,7 +593,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.76,
+     "indicativePrice": 0.765,
      "league": "NBA"
     },
     {
@@ -819,7 +603,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.62,
+     "indicativePrice": 0.615,
      "league": "NBA"
     },
     {
@@ -829,7 +613,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.53,
+     "indicativePrice": 0.46,
      "league": "NBA"
     },
     {
@@ -839,7 +623,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.89,
+     "indicativePrice": 0.885,
      "league": "NBA"
     },
     {
@@ -859,7 +643,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.61,
+     "indicativePrice": 0.48,
      "league": "NBA"
     },
     {
@@ -869,7 +653,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.815,
+     "indicativePrice": 0.835,
      "league": "NBA"
     },
     {
@@ -879,7 +663,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.5,
+     "indicativePrice": 0.375,
      "league": "NBA"
     },
     {
@@ -889,7 +673,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.93,
+     "indicativePrice": 0.925,
      "league": "NBA"
     },
     {
@@ -899,7 +683,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.94,
+     "indicativePrice": 0.97,
      "league": "NBA"
     },
     {
@@ -909,7 +693,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.73,
+     "indicativePrice": 0.765,
      "league": "NBA"
     },
     {
@@ -919,7 +703,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.51,
+     "indicativePrice": 0.48,
      "league": "NBA"
     },
     {
@@ -949,7 +733,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.89,
+     "indicativePrice": 0.865,
      "league": "NBA"
     },
     {
@@ -959,7 +743,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T03:00:00Z",
-     "indicativePrice": 0.97,
+     "indicativePrice": 0.975,
      "league": "NBA"
     }
    ],
