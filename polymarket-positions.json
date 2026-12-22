@@ -1,7 +1,7 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-22T00:16:09.298Z",
+ "updatedAt": "2026-12-22T00:17:41.707Z",
  "ok": true,
  "accounts": [
   {
@@ -54,7 +54,7 @@
      "state": "pending",
      "live": false,
      "startTime": "2026-12-22T03:30:00Z",
-     "indicativePrice": 0.8,
+     "indicativePrice": 0.805,
      "league": "NBA"
     },
     {
@@ -94,7 +94,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T00:00:00Z",
-     "indicativePrice": 0.635,
+     "indicativePrice": 0.665,
      "league": "NBA"
     },
     {
@@ -124,7 +124,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T00:00:00Z",
-     "indicativePrice": 0.91,
+     "indicativePrice": 0.905,
      "league": "NBA"
     },
     {
@@ -204,36 +204,6 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T00:00:00Z",
-     "indicativePrice": 0.52,
-     "league": "NBA"
-    },
-    {
-     "title": "NY Knicks vs. CLE Cavaliers",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-22T00:00:00Z",
-     "indicativePrice": 0.84,
-     "league": "NBA"
-    },
-    {
-     "title": "NY Knicks vs. CLE Cavaliers",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-22T00:00:00Z",
-     "indicativePrice": 0.84,
-     "league": "NBA"
-    },
-    {
-     "title": "NY Knicks vs. CLE Cavaliers",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-22T00:00:00Z",
      "indicativePrice": 0.745,
      "league": "NBA"
     },
@@ -244,7 +214,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T00:00:00Z",
-     "indicativePrice": 0.685,
+     "indicativePrice": 0.845,
      "league": "NBA"
     },
     {
@@ -264,13 +234,53 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T00:00:00Z",
-     "indicativePrice": 0.945,
+     "indicativePrice": 0.815,
      "league": "NBA"
     },
     {
      "title": "NY Knicks vs. CLE Cavaliers",
      "pick": "Yes",
      "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-22T00:00:00Z",
+     "indicativePrice": 0.735,
+     "league": "NBA"
+    },
+    {
+     "title": "NY Knicks vs. CLE Cavaliers",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-22T00:00:00Z",
+     "indicativePrice": 0.835,
+     "league": "NBA"
+    },
+    {
+     "title": "NY Knicks vs. CLE Cavaliers",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-22T00:00:00Z",
+     "indicativePrice": 0.95,
+     "league": "NBA"
+    },
+    {
+     "title": "NY Knicks vs. CLE Cavaliers",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-22T00:00:00Z",
+     "indicativePrice": 0.79,
+     "league": "NBA"
+    },
+    {
+     "title": "PHI 76ers vs. CHA Hornets",
+     "pick": "No",
+     "side": "NO",
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T00:00:00Z",
@@ -284,7 +294,37 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T00:00:00Z",
-     "indicativePrice": 0.76,
+     "indicativePrice": 0.825,
+     "league": "NBA"
+    },
+    {
+     "title": "PHI 76ers vs. CHA Hornets",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-22T00:00:00Z",
+     "indicativePrice": 0.74,
+     "league": "NBA"
+    },
+    {
+     "title": "PHI 76ers vs. CHA Hornets",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-22T00:00:00Z",
+     "indicativePrice": 0.695,
+     "league": "NBA"
+    },
+    {
+     "title": "PHI 76ers vs. CHA Hornets",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-22T00:00:00Z",
+     "indicativePrice": 0.905,
      "league": "NBA"
     },
     {
@@ -294,47 +334,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-22T00:00:00Z",
-     "indicativePrice": 0.8,
-     "league": "NBA"
-    },
-    {
-     "title": "PHI 76ers vs. CHA Hornets",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-22T00:00:00Z",
-     "indicativePrice": 0.755,
-     "league": "NBA"
-    },
-    {
-     "title": "PHI 76ers vs. CHA Hornets",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-22T00:00:00Z",
-     "indicativePrice": 0.72,
-     "league": "NBA"
-    },
-    {
-     "title": "PHI 76ers vs. CHA Hornets",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-22T00:00:00Z",
-     "indicativePrice": 0.9,
-     "league": "NBA"
-    },
-    {
-     "title": "PHI 76ers vs. CHA Hornets",
-     "pick": "No",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-22T00:00:00Z",
-     "indicativePrice": 0.9,
+     "indicativePrice": 0.895,
      "league": "NBA"
     },
     {
