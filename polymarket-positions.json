@@ -1,13 +1,13 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-23T03:04:10.239Z",
+ "updatedAt": "2026-12-23T03:05:41.924Z",
  "ok": true,
  "accounts": [
   {
    "account": "sports",
    "ok": true,
-   "openCount": 1
+   "openCount": 2
   },
   {
    "account": "main",
@@ -15,8 +15,29 @@
    "error": "HTTP 401 (API key rejected)"
   }
  ],
- "openCount": 1,
+ "openCount": 2,
  "positions": [
+  {
+   "id": "aec-nba-det-okc-2026-12-22",
+   "account": "sports",
+   "kind": "single",
+   "title": "DET Pistons vs. OKC Thunder",
+   "side": "Thunder",
+   "shares": -0.11,
+   "entryPrice": 0,
+   "avgPriceInclFees": 0.18,
+   "currentPrice": 0.18,
+   "costBasisUsd": 0.02,
+   "baseCostUsd": 0,
+   "feesUsd": 0,
+   "currentValueUsd": 0.02,
+   "unrealizedPnlUsd": 0,
+   "priceMove": 0.18,
+   "legCounts": {},
+   "legs": [],
+   "expired": false,
+   "positionUpdatedAt": "2026-12-23T03:04:58.723Z"
+  },
   {
    "id": "crossd-58da0eca75f6f092",
    "account": "sports",
@@ -55,7 +76,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-23T01:00:00Z",
-     "indicativePrice": 0.165,
+     "indicativePrice": 0.185,
      "league": "NBA"
     },
     {
@@ -105,7 +126,7 @@
      "state": "pending",
      "live": false,
      "startTime": "2026-12-23T03:30:00Z",
-     "indicativePrice": 0.795,
+     "indicativePrice": 0.805,
      "league": "NBA"
     },
     {
@@ -115,7 +136,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-23T01:00:00Z",
-     "indicativePrice": 0.835,
+     "indicativePrice": 0.83,
      "league": "NBA"
     },
     {
