@@ -1,7 +1,7 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-23T01:22:55.479Z",
+ "updatedAt": "2026-12-23T01:24:33.230Z",
  "ok": true,
  "accounts": [
   {
@@ -44,7 +44,7 @@
      "state": "pending",
      "live": false,
      "startTime": "2026-12-23T03:30:00Z",
-     "indicativePrice": 0.58,
+     "indicativePrice": 0.585,
      "league": "NBA"
     },
     {
@@ -54,7 +54,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-23T01:00:00Z",
-     "indicativePrice": 0.48,
+     "indicativePrice": 0.475,
      "league": "NBA"
     },
     {
@@ -84,7 +84,7 @@
      "state": "pending",
      "live": false,
      "startTime": "2026-12-23T03:30:00Z",
-     "indicativePrice": 0.87,
+     "indicativePrice": 0.875,
      "league": "NBA"
     },
     {
@@ -104,6 +104,16 @@
      "state": "pending",
      "live": false,
      "startTime": "2026-12-23T03:30:00Z",
+     "indicativePrice": 0.795,
+     "league": "NBA"
+    },
+    {
+     "title": "DET Pistons vs. OKC Thunder",
+     "pick": "Yes",
+     "side": "YES",
+     "state": "pending",
+     "live": true,
+     "startTime": "2026-12-23T01:00:00Z",
      "indicativePrice": 0.79,
      "league": "NBA"
     },
@@ -124,17 +134,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-23T01:00:00Z",
-     "indicativePrice": 0.85,
-     "league": "NBA"
-    },
-    {
-     "title": "DET Pistons vs. OKC Thunder",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-23T01:00:00Z",
-     "indicativePrice": 0.915,
+     "indicativePrice": 0.91,
      "league": "NBA"
     }
    ],
