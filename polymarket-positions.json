@@ -1,13 +1,13 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-23T03:37:54.243Z",
+ "updatedAt": "2026-12-23T03:39:25.678Z",
  "ok": true,
  "accounts": [
   {
    "account": "sports",
    "ok": true,
-   "openCount": 2
+   "openCount": 0
   },
   {
    "account": "main",
@@ -15,154 +15,7 @@
    "error": "HTTP 401 (API key rejected)"
   }
  ],
- "openCount": 2,
- "positions": [
-  {
-   "id": "aec-nba-det-okc-2026-12-22",
-   "account": "sports",
-   "kind": "single",
-   "title": "DET Pistons vs. OKC Thunder",
-   "side": "Thunder",
-   "shares": -0.11,
-   "entryPrice": 0,
-   "avgPriceInclFees": 0.18,
-   "currentPrice": 0.01,
-   "costBasisUsd": 0.02,
-   "baseCostUsd": 0,
-   "feesUsd": 0,
-   "currentValueUsd": 0,
-   "unrealizedPnlUsd": -0.02,
-   "priceMove": 0.01,
-   "legCounts": {},
-   "legs": [],
-   "expired": false,
-   "positionUpdatedAt": "2026-12-23T03:04:58.723Z"
-  },
-  {
-   "id": "crossd-58da0eca75f6f092",
-   "account": "sports",
-   "kind": "combo",
-   "title": "10-leg combo · DAL Mavericks vs. GS Warriors + DET Pistons vs. OKC Thunder",
-   "side": "Combo (Yes)",
-   "shares": 93.63,
-   "entryPrice": 0.044,
-   "avgPriceInclFees": 0.049,
-   "currentPrice": 0.044,
-   "costBasisUsd": 4.6,
-   "baseCostUsd": 4.12,
-   "feesUsd": 0.48,
-   "currentValueUsd": 4.12,
-   "unrealizedPnlUsd": -0.48,
-   "priceMove": 0,
-   "legCounts": {
-    "pending": 8,
-    "won": 2
-   },
-   "legs": [
-    {
-     "title": "DAL Mavericks vs. GS Warriors",
-     "pick": "Mavericks",
-     "side": "YES",
-     "state": "pending",
-     "live": false,
-     "startTime": "2026-12-23T03:30:00Z",
-     "indicativePrice": 0.58,
-     "league": "NBA"
-    },
-    {
-     "title": "DET Pistons vs. OKC Thunder",
-     "pick": "Thunder",
-     "side": "NO",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-23T01:00:00Z",
-     "indicativePrice": 0.01,
-     "league": "NBA"
-    },
-    {
-     "title": "DAL Mavericks vs. GS Warriors",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": false,
-     "startTime": "2026-12-23T03:30:00Z",
-     "indicativePrice": 0.705,
-     "league": "NBA"
-    },
-    {
-     "title": "DAL Mavericks vs. GS Warriors",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": false,
-     "startTime": "2026-12-23T03:30:00Z",
-     "indicativePrice": 0.815,
-     "league": "NBA"
-    },
-    {
-     "title": "DAL Mavericks vs. GS Warriors",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": false,
-     "startTime": "2026-12-23T03:30:00Z",
-     "indicativePrice": 0.87,
-     "league": "NBA"
-    },
-    {
-     "title": "DAL Mavericks vs. GS Warriors",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": false,
-     "startTime": "2026-12-23T03:30:00Z",
-     "indicativePrice": 0.495,
-     "league": "NBA"
-    },
-    {
-     "title": "DAL Mavericks vs. GS Warriors",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": false,
-     "startTime": "2026-12-23T03:30:00Z",
-     "indicativePrice": 0.795,
-     "league": "NBA"
-    },
-    {
-     "title": "DET Pistons vs. OKC Thunder",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "pending",
-     "live": true,
-     "startTime": "2026-12-23T01:00:00Z",
-     "indicativePrice": 0.97,
-     "league": "NBA"
-    },
-    {
-     "title": "DET Pistons vs. OKC Thunder",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "won",
-     "live": true,
-     "startTime": "2026-12-23T01:00:00Z",
-     "indicativePrice": 0.99,
-     "league": "NBA"
-    },
-    {
-     "title": "DET Pistons vs. OKC Thunder",
-     "pick": "Yes",
-     "side": "YES",
-     "state": "won",
-     "live": true,
-     "startTime": "2026-12-23T01:00:00Z",
-     "indicativePrice": 0.99,
-     "league": "NBA"
-    }
-   ],
-   "expired": false,
-   "positionUpdatedAt": "2026-12-22T18:16:25.332Z"
-  }
- ],
+ "openCount": 0,
+ "positions": [],
  "priceBasis": "currentPrice = Polymarket cashValue / shares; entryPrice = average fill price excluding fees (costPerShare). unrealizedPnlUsd = cashValue - cost (cost includes fees)."
 }
