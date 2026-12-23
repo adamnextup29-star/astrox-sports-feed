@@ -1,7 +1,7 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-23T01:54:37.099Z",
+ "updatedAt": "2026-12-23T01:56:08.554Z",
  "ok": true,
  "accounts": [
   {
@@ -54,7 +54,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-23T01:00:00Z",
-     "indicativePrice": 0.54,
+     "indicativePrice": 0.52,
      "league": "NBA"
     },
     {
@@ -84,7 +84,7 @@
      "state": "pending",
      "live": false,
      "startTime": "2026-12-23T03:30:00Z",
-     "indicativePrice": 0.87,
+     "indicativePrice": 0.875,
      "league": "NBA"
     },
     {
@@ -94,7 +94,7 @@
      "state": "pending",
      "live": false,
      "startTime": "2026-12-23T03:30:00Z",
-     "indicativePrice": 0.485,
+     "indicativePrice": 0.48,
      "league": "NBA"
     },
     {
@@ -114,7 +114,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-23T01:00:00Z",
-     "indicativePrice": 0.71,
+     "indicativePrice": 0.72,
      "league": "NBA"
     },
     {
@@ -124,7 +124,7 @@
      "state": "pending",
      "live": true,
      "startTime": "2026-12-23T01:00:00Z",
-     "indicativePrice": 0.94,
+     "indicativePrice": 0.99,
      "league": "NBA"
     },
     {
