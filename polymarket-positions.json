@@ -1,7 +1,7 @@
 {
  "schema": "astrox-pm-positions-v1",
  "source": "Polymarket US portfolio API (read-only)",
- "updatedAt": "2026-12-23T22:09:26.197Z",
+ "updatedAt": "2026-12-23T22:10:58.404Z",
  "ok": true,
  "accounts": [
   {
@@ -84,7 +84,7 @@
      "state": "pending",
      "live": false,
      "startTime": "2026-12-24T03:00:00Z",
-     "indicativePrice": 0.6,
+     "indicativePrice": 0.595,
      "league": "NBA"
     },
     {
@@ -144,7 +144,7 @@
      "state": "pending",
      "live": false,
      "startTime": "2026-12-24T00:30:00Z",
-     "indicativePrice": 0.805,
+     "indicativePrice": 0.795,
      "league": "NBA"
     },
     {
@@ -254,7 +254,7 @@
      "state": "pending",
      "live": false,
      "startTime": "2026-12-24T00:30:00Z",
-     "indicativePrice": 0.875,
+     "indicativePrice": 0.87,
      "league": "NBA"
     },
     {
@@ -330,13 +330,13 @@
    "shares": 2109.52,
    "entryPrice": 0.002,
    "avgPriceInclFees": 0.002,
-   "currentPrice": 0.0022,
+   "currentPrice": 0.0021,
    "costBasisUsd": 5,
    "baseCostUsd": 4.43,
    "feesUsd": 0.57,
-   "currentValueUsd": 4.64,
-   "unrealizedPnlUsd": -0.36,
-   "priceMove": 0.0002,
+   "currentValueUsd": 4.43,
+   "unrealizedPnlUsd": -0.57,
+   "priceMove": 0.0001,
    "legCounts": {
     "pending": 15
    },
@@ -388,7 +388,7 @@
      "state": "pending",
      "live": false,
      "startTime": "2026-12-24T03:00:00Z",
-     "indicativePrice": 0.6,
+     "indicativePrice": 0.595,
      "league": "NBA"
     },
     {
@@ -458,7 +458,7 @@
      "state": "pending",
      "live": false,
      "startTime": "2026-12-24T00:30:00Z",
-     "indicativePrice": 0.805,
+     "indicativePrice": 0.795,
      "league": "NBA"
     },
     {
@@ -562,7 +562,7 @@
      "state": "pending",
      "live": false,
      "startTime": "2026-12-24T03:00:00Z",
-     "indicativePrice": 0.6,
+     "indicativePrice": 0.595,
      "league": "NBA"
     },
     {
@@ -602,7 +602,7 @@
      "state": "pending",
      "live": false,
      "startTime": "2026-12-24T00:30:00Z",
-     "indicativePrice": 0.805,
+     "indicativePrice": 0.795,
      "league": "NBA"
     },
     {
